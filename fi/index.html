@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Päättelytesti ja soveltuvuustesti: harjoittele matriisitehtäviä ratkaisuineen</title>
+<meta name="description" content="Harjoittele matriisitehtäviä, joita käytetään rekrytoinnin päättely- ja soveltuvuustesteissä, kuten Matrigmassa ja SHL:n testeissä. Ratkaise täällä viisi tehtävää ilmaiseksi, ja selitys käy läpi jokaisen säännön.">
+<link rel="canonical" href="https://matrixreasoning.app/fi/">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Päättelytesti: matriisit">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:title" content="Mene paikalle valmistautuneena. Harjoittele rekrytoinnin päättelytestiin.">
+<meta property="og:description" content="Matriisitehtäviä, joita käytetään rekrytoinnin päättelytesteissä. Ratkaisut, jotka kertovat tarkalleen, mikä jäi huomaamatta. Ratkaise viisi tehtävää ilmaiseksi.">
+<meta property="og:url" content="https://matrixreasoning.app/fi/">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" as="image" href="/assets/img/fi_puzzle.webp" fetchpriority="high">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "WebSite", "@id": "https://matrixreasoning.app/fi/#website", "url": "https://matrixreasoning.app/fi/", "name": "Päättelytesti: matriisit", "inLanguage": "fi" },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Päättelytesti: matriisit",
+      "alternateName": "Matristräning",
+      "operatingSystem": "iOS",
+      "applicationCategory": "EducationalApplication",
+      "description": "Harjoittele matriisipäättelyä rekrytoinnin päättelytesteihin. Harjoittelu ratkaisuineen, jotka selittävät jokaisen säännön, ja ajastettu testi mukautuvalla vaikeustasolla.",
+      "url": "https://matrixreasoning.app/fi/",
+      "installUrl": "https://apps.apple.com/fi/app/id6814397251",
+      "author": { "@type": "Person", "name": "Petter Höglander" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK", "description": "Viisi harjoitustehtävää ilmaiseksi, loput kertaostoksella." }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "Mikä on matriisitesti?", "acceptedAnswer": { "@type": "Answer", "text": "Matriisitesti, jota kutsutaan usein myös päättelytestiksi tai soveltuvuustestiksi, mittaa kykyä nähdä kuvioissa säännönmukaisuuksia. Jokainen tehtävä on kolmen kertaa kolmen ruudun ruudukko, josta yhdeksäs ruutu puuttuu. Tehtävänä on löytää säännöt ja valita vaihtoehto, joka sopii." } },
+        { "@type": "Question", "name": "Kuinka kauan päättelytestiin valmistautuminen vie?", "acceptedAnswer": { "@type": "Answer", "text": "Formaatti tulee tutuksi muutamassa päivässä. Olennaista on nähdä kaikki sääntötyypit ja ratkaista muutama tehtävä aikaa vastaan. Muutama keskittynyt harjoituskerta antaa enemmän kuin viikkojen hajanainen harjoittelu." } },
+        { "@type": "Question", "name": "Voiko harjoittelu parantaa tulosta soveltuvuustestissä?", "acceptedAnswer": { "@type": "Answer", "text": "Harjoittelu vaikuttaa tämäntyyppisissä tehtävissä. Se, joka tuntee formaatin, ei joudu opettelemaan sitä testin aikana, tekee vähemmän huolimattomuusvirheitä ja käyttää ajan paremmin. Kukaan ei voi luvata tulosta, ja sovelluksen taso on sovelluksen oma asteikko." } },
+        { "@type": "Question", "name": "Onko tämä hyvää harjoitusta päättelytestiin?", "acceptedAnswer": { "@type": "Answer", "text": "Kuvio-osaan kyllä. Tehtävät ovat kolme kertaa kolme kuviota, joista yksi ruutu puuttuu, ja vaikeustaso nousee, kuten Matrigmassa. Numeerisia tai sanallisia tehtäviä sovelluksessa ei harjoitella. Päättelytesti: matriisit on riippumaton sovellus, eikä sillä ole yhteyttä yhteenkään testien tarjoajaan." } },
+        { "@type": "Question", "name": "Mitä sovellus maksaa?", "acceptedAnswer": { "@type": "Answer", "text": "Viisi harjoitustehtävää on ilmaisia. Loput avataan kertaostoksella, ei tilausta. Hinta näkyy App Storessa." } }
+      ]
+    }
+  ]
+}
+</script>
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Päävalikko">
+  <a class="wordmark" href="/fi/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Päättelytesti: matriisit</span></a>
+  <div class="links"><a href="#try">Kokeile tehtävää</a><a href="/fi/saannot/">Säännöt</a><a href="/fi/mika-on-matriisitesti.html">Matriisitesteistä</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Kieli"><span lang="fi">FI</span><a href="/" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/fi/app/id6814397251?pt=126693486&amp;ct=fi-start&amp;mt=8&amp;l=fi"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Kokeile ilmaiseksi</a>
+</nav>
+
+<main>
+  <header class="hero">
+    <h1>Harjoittele päättelytestiin.</h1>
+    <p class="lead">Mene paikalle valmistautuneena. Matriisitehtäviä, joita käytetään rekrytoinnin päättelytesteissä, ja ratkaisut, jotka kertovat tarkalleen, mikä jäi huomaamatta.</p>
+    <div class="actions">
+      <a class="button light" href="https://apps.apple.com/fi/app/id6814397251?pt=126693486&amp;ct=fi-start&amp;mt=8&amp;l=fi"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Lataa App Storesta</a>
+    </div>
+    <div class="phones" aria-hidden="true">
+      <div class="phone side left"><img src="/assets/img/fi_answer.webp" width="600" height="1304" alt=""></div>
+      <div class="phone center"><img src="/assets/img/fi_puzzle.webp" width="600" height="1304" alt="" fetchpriority="high"></div>
+      <div class="phone side right"><img src="/assets/img/fi_stats.webp" width="600" height="1304" alt=""></div>
+    </div>
+  </header>
+
+  <section class="block" id="level">
+    <div class="block-head">
+      <h2>Kaksi tasoa ylös.</h2>
+      <p>Sovelluksella harjoitelleet nostivat tasoaan keskimäärin kaksi askelta. Se voi ratkaista, saatko työpaikan vai karsiudutko.</p>
+    </div>
+    <div class="proof">
+      <article class="card level-card">
+        <svg class="level-chart" viewBox="0 0 320 176" role="img" aria-label="Taso nousi keskimäärin ensimmäisen testin arvosta 5,4 viimeisimmän arvoon 7,6.">
+          <defs><linearGradient id="level-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="fill-top"/><stop offset="1" class="fill-bottom"/></linearGradient></defs>
+          <line x1="40" y1="150.0" x2="300" y2="150.0" class="edge"/><line x1="40" y1="103.3" x2="300" y2="103.3" class="edge"/><line x1="40" y1="56.7" x2="300" y2="56.7" class="edge"/><line x1="40" y1="10.0" x2="300" y2="10.0" class="edge"/>
+          <text x="0" y="14" class="axis">10</text><text x="6" y="154" class="axis">1</text>
+          <path d="M40 81.6 C50.8 79.0 83.3 67.6 105 66.0 C126.7 64.4 148.3 74.0 170 72.2 C191.7 70.4 213.3 59.3 235 55.1 C256.7 51.0 289.2 48.6 300 47.3 L300 150 L40 150 Z" fill="url(#level-fill)"/>
+          <line x1="40" y1="88.6" x2="40" y2="150" class="drop"/><line x1="105" y1="73.0" x2="105" y2="150" class="drop"/><line x1="170" y1="79.2" x2="170" y2="150" class="drop"/><line x1="235" y1="62.1" x2="235" y2="150" class="drop"/><line x1="300" y1="54.3" x2="300" y2="150" class="drop"/>
+          <path d="M40 81.6 C50.8 79.0 83.3 67.6 105 66.0 C126.7 64.4 148.3 74.0 170 72.2 C191.7 70.4 213.3 59.3 235 55.1 C256.7 51.0 289.2 48.6 300 47.3" class="arc"/>
+          <circle cx="105" cy="66.0" r="3.5" class="mid"/><circle cx="170" cy="72.2" r="3.5" class="mid"/><circle cx="235" cy="55.1" r="3.5" class="mid"/>
+          <circle cx="40" cy="81.6" r="5" class="dot"/><circle cx="300" cy="47.3" r="10" class="halo"/><circle cx="300" cy="47.3" r="5.5" class="dot"/>
+          <text x="40" y="68.6" class="value" text-anchor="start">5,4</text><text x="300" y="32.3" class="value last" text-anchor="end">7,6</text>
+          <text x="40" y="172" class="axis" text-anchor="start">Ensimmäinen testi</text><text x="300" y="172" class="axis" text-anchor="end">Viimeisin testi</text>
+        </svg>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="reviews" aria-label="Arvostelut App Storessa">
+    <div class="acclaim">
+      <div class="laurel"><svg viewBox="-3 -6 46 72" aria-hidden="true"><g fill="currentColor"><path d="M30.8 54.5A25 25 0 0 1 26.6 6.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(26.6 53.2) rotate(150)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(26.6 53.2) rotate(252)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(18.4 47.8) rotate(173)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(18.4 47.8) rotate(275)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(12.9 39.6) rotate(195)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(12.9 39.6) rotate(297)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(11.0 30.0) rotate(218)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(11.0 30.0) rotate(320)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(12.9 20.4) rotate(241)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(12.9 20.4) rotate(343)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(18.4 12.2) rotate(263)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(18.4 12.2) rotate(365)"/><path d="M0 0C3.0 -2.9 7.5 -2.9 10.0 0C7.5 2.9 3.0 2.9 0 0Z" transform="translate(26.6 6.8) rotate(338)"/></g></svg><div class="laurel-body"><strong>Huippuarvosanat App Storessa</strong><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span></div><svg viewBox="-3 -6 46 72" aria-hidden="true"><g fill="currentColor" transform="translate(40 0) scale(-1 1)"><path d="M30.8 54.5A25 25 0 0 1 26.6 6.8" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(26.6 53.2) rotate(150)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(26.6 53.2) rotate(252)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(18.4 47.8) rotate(173)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(18.4 47.8) rotate(275)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(12.9 39.6) rotate(195)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(12.9 39.6) rotate(297)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(11.0 30.0) rotate(218)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(11.0 30.0) rotate(320)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(12.9 20.4) rotate(241)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(12.9 20.4) rotate(343)"/><path d="M0 0C3.4 -3.2 8.6 -3.2 11.5 0C8.6 3.2 3.4 3.2 0 0Z" transform="translate(18.4 12.2) rotate(263)"/><path d="M0 0C2.5 -2.6 6.4 -2.6 8.5 0C6.4 2.6 2.5 2.6 0 0Z" transform="translate(18.4 12.2) rotate(365)"/><path d="M0 0C3.0 -2.9 7.5 -2.9 10.0 0C7.5 2.9 3.0 2.9 0 0Z" transform="translate(26.6 6.8) rotate(338)"/></g></svg></div>
+      <figure class="big-quote">
+        <blockquote>”Sain työpaikan. Parin tunnin harjoittelun jälkeen olo oli todella varma.”</blockquote>
+        <figcaption>iOS-käyttäjä · 13.10.2026</figcaption>
+      </figure>
+      <div class="quotes">
+        <figure class="card quote">
+          <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span>
+          <blockquote>Helpoin kokeilemani sovellus. Mukavaa, ettei tarvita tilausta.</blockquote>
+          <figcaption>iOS-käyttäjä · 16.10.2026</figcaption>
+        </figure>
+        <figure class="card quote">
+          <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span>
+          <blockquote>Näin, mitkä periaatteet olin ohittanut, ja pystyin oppimaan ne.</blockquote>
+          <figcaption>iOS-käyttäjä · 5.10.2026</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+<section class="block" id="value">
+    <div class="block-head">
+      <h2>Kolme asiaa, jotka saat.</h2>
+      <p>Formaatti tulee tutuksi muutamassa päivässä. Ratkaisevaa on ymmärtää jokainen virhe.</p>
+    </div>
+    <div class="value">
+      <article class="card">
+        <div class="glyph" data-cell-json='{"shape":"hexagon","fill":"striped","lines":17}'></div>
+        <h3>Ratkaisut, jotka selittävät</h3>
+        <p>Ei "määrä muuttuu", vaan "määrä kasvaa yhdellä oikealle ja vähenee yhdellä alaspäin". Jokaisen vastauksen jälkeen näet tarkalleen, mitkä säännöt olivat voimassa, ja esimerkin siitä säännöstä, joka jäi huomaamatta.</p>
+      </article>
+      <article class="card">
+        <div class="glyph" data-cell-json='{"shape":"pentagon","fill":"solid","count":3,"lines":0}'></div>
+        <h3>Testi kuin oikea</h3>
+        <p>Kaksitoista ajastettua tehtävää mukautuvalla vaikeustasolla, kuten rekrytoinnissa. Lopuksi saat tason 1–10, oikeiden vastausten määrän ja jokaisen tehtävän läpikäynnin.</p>
+      </article>
+      <article class="card">
+        <div class="glyph" data-cell-json='{"shape":"star","fill":"dotted","position":2,"lines":0}'></div>
+        <h3>Tehtävät, jotka eivät lopu</h3>
+        <p>Jokainen tehtävä luodaan puhelimessa ja tarkistetaan, niin että täsmälleen yksi vaihtoehto on oikein. Kahdeksantoista sääntötyyppiä, kymmenen tasoa, ei listaa, joka loppuisi kesken.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="app">
+    <div class="block-head">
+      <h2>Tältä se näyttää.</h2>
+      <p>Rauhallinen, lähes mustavalkoinen. Vain tehtävä vaatii huomiota.</p>
+    </div>
+    <div class="shots">
+      <figure>
+        <div class="phone"><img src="/assets/img/fi_puzzle.webp" width="600" height="1304" alt="Tehtävänäkymä: kolme kertaa kolme kuvion matriisi, yksi ruutu puuttuu, alla kuusi vaihtoehtoa." loading="lazy"></div>
+        <figcaption><strong>Löydä sääntö.</strong>Valitse kuvio, joka sopii.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/fi_answer.webp" width="600" height="1304" alt="Ratkaisu väärän vastauksen jälkeen: oikea vaihtoehto on merkitty, ja jokainen sääntö on selitetty tekstinä." loading="lazy"></div>
+        <figcaption><strong>Ratkaisu heti.</strong>Jokainen sääntö selitettynä.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/fi_example.webp" width="600" height="1304" alt="Ratkaistu esimerkki säännöstä Kolmen arvon jako." loading="lazy"></div>
+        <figcaption><strong>Esimerkki jokaisesta säännöstä.</strong>Katso se, joka jäi huomaamatta.</figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="/assets/img/fi_stats.webp" width="600" height="1304" alt="Tilastonäkymä: taso ajan mittaan ja virheiden osuus sääntötyypeittäin." loading="lazy"></div>
+        <figcaption><strong>Seuraa tasoasi.</strong>Näe, mitä kannattaa harjoitella.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="try">
+    <div class="block-head">
+      <h2>Testaa itsesi.</h2>
+      <p>Viisi kysymystä nousevalla vaikeustasolla, tässä ja nyt. Lopuksi saat tuloksesi.</p>
+    </div>
+    <div class="card sample" data-sample="/assets/puzzles.json" data-sample-app="https://apps.apple.com/fi/app/id6814397251?pt=126693486&amp;ct=fi-start&amp;mt=8&amp;l=fi">
+      <div class="sample-body"><p class="caption">Ladataan tehtäviä …</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="logiktest">
+    <!-- karusell -->
+    <div class="carousel" data-carousel role="region" aria-label="Ennen testiä">
+      <div class="carousel-track">
+        <div class="dark-card" id="test-oversikt">
+          <div>
+            <p class="kicker">Ennen testiä</p>
+            <h2>Hyvää harjoitusta matriisipohjaisiin päättelytesteihin.</h2>
+          </div>
+          <div>
+            <p>Rekrytoinnin päättelytesteissä käytetään usein sanattomia tehtäviä, joissa kuviot noudattavat sääntöjä. Assession Matrigma koostuu juuri tämäntyyppisistä matriiseista, ja SHL:n induktiivinen testi näyttää kuvioita sarjassa, joka noudattaa samanlaisia sääntöjä.</p>
+            <p>Päättelytesti: matriisit harjoittaa juuri tätä formaattia: harjoittelussa ratkaisuin, testissä kelloa vastaan. Näin toimivat <a href="/fi/matrigma-testi.html">Matrigma</a>, <a href="/fi/shl-testi.html">SHL:n induktiivinen testi</a> ja <a href="/fi/ravenin-matriisit.html">Ravenin matriisit</a>.</p>
+            <p class="caption">Päättelytesti: matriisit on riippumaton sovellus, eikä sillä ole yhteyttä Assessioon, SHL:ään tai muihin testien tarjoajiin. Tehtävät ovat omiamme, ja sovelluksen taso on sovelluksen oma asteikko eikä ennusta tulosta missään muussa testissä.</p>
+          </div>
+        </div>
+        <div class="dark-card" id="test-matrigma">
+          <div>
+            <p class="kicker">Ennen testiä</p>
+            <h2>Matrigma: valmistaudu etukäteen.</h2>
+          </div>
+          <div>
+            <p>Kaksitoista minuuttia, yksi tehtävä kerrallaan, ja vaikeustaso seuraa vastauksiasi. Opettele formaatti etukäteen, ja saat selityksen jokaiseen virheeseen.</p>
+            <p>Sovellus harjoittaa juuri tätä muotoa: ratkaisut harjoitustilassa ja kello testitilassa. Lisää sivulla <a href="/fi/matrigma-testi.html">Matrigma</a> ja <a href="/fi/matrigma-testi-esimerkit.html">kolmessa ratkaistussa esimerkkitehtävässä</a>.</p>
+            <p class="caption">Päättelytesti: matriisit on riippumaton sovellus, eikä sillä ole yhteyttä Assessioon tai Matrigmaan. Sovelluksen taso on sovelluksen oma asteikko eikä ennusta tulosta missään muussa testissä.</p>
+          </div>
+        </div>
+        <div class="dark-card" id="test-shl">
+          <div>
+            <p class="kicker">Ennen testiä</p>
+            <h2>SHL:n induktiivinen testi: valmistaudu etukäteen.</h2>
+          </div>
+          <div>
+            <p>Kuvioita sarjassa, ja sinä etsit seuraavan. Säännöt ovat samat kuin matriisissa. Opettele ne etukäteen, ja saat selityksen jokaiseen virheeseen.</p>
+            <p>Sovellus harjoittaa juuri tätä muotoa: ratkaisut harjoitustilassa ja kello testitilassa. Lisää sivulla <a href="/fi/shl-testi.html">SHL:n induktiivinen testi</a> ja <a href="/fi/shl-testi-esimerkit.html">kolmessa ratkaistussa esimerkkitehtävässä</a>.</p>
+            <p class="caption">Päättelytesti: matriisit on riippumaton sovellus, eikä sillä ole yhteyttä SHL:ään. SHL on omistajansa tavaramerkki. Sovelluksessa harjoitellaan matriisitehtäviä, ei SHL:n sarjaformaattia. Sovelluksen taso on sovelluksen oma asteikko eikä ennusta tulosta missään muussa testissä.</p>
+          </div>
+        </div>
+        <div class="dark-card" id="test-raven">
+          <div>
+            <p class="kicker">Ennen testiä</p>
+            <h2>Ravenin matriisit: valmistaudu etukäteen.</h2>
+          </div>
+          <div>
+            <p>Kolme kertaa kolme kuviota, yksi puuttuu, ja tehtävät vaikeutuvat. Opettele formaatti etukäteen, ja saat selityksen jokaiseen virheeseen.</p>
+            <p>Sovellus harjoittaa juuri tätä muotoa: ratkaisut harjoitustilassa ja kello testitilassa. Lisää sivulla <a href="/fi/ravenin-matriisit.html">Ravenin matriisit</a> ja <a href="/fi/ravenin-matriisit-esimerkit.html">kolmessa ratkaistussa esimerkkitehtävässä</a>.</p>
+            <p class="caption">Päättelytesti: matriisit on riippumaton sovellus, eikä sillä ole yhteyttä Pearsoniin tai TalentLensiin. Raven’s on omistajansa tavaramerkki. Sovelluksen taso on sovelluksen oma asteikko eikä ennusta tulosta missään muussa testissä.</p>
+          </div>
+        </div>
+        <div class="dark-card" id="test-logiks">
+          <div>
+            <p class="kicker">Ennen testiä</p>
+            <h2>Cubiks Logiks: valmistaudu etukäteen.</h2>
+          </div>
+          <div>
+            <p>Abstraktissa osassa on 24 sekuntia tehtävää kohden. Opettele säännöt etukäteen, ja saat selityksen jokaiseen virheeseen.</p>
+            <p>Sovellus harjoittaa juuri tätä muotoa: ratkaisut harjoitustilassa ja kello testitilassa. Lisää sivulla <a href="/fi/cubiks-logiks.html">Cubiks Logiks</a> ja <a href="/fi/cubiks-logiks-esimerkit.html">kolmessa ratkaistussa esimerkkitehtävässä</a>.</p>
+            <p class="caption">Päättelytesti: matriisit on riippumaton sovellus, eikä sillä ole yhteyttä Talogyyn tai Cubiksiin. Logiks on omistajansa tavaramerkki. Sovelluksessa harjoitellaan abstraktia osaa, ei verbaalista tai numeerista. Sovelluksen taso on sovelluksen oma asteikko eikä ennusta tulosta missään muussa testissä.</p>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-dots" data-label="Näytä {n}/{total}"></div>
+    </div>
+    <!-- /karusell -->
+  </section>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Lataa Päättelytesti: matriisit.</h2>
+      <p>Viisi harjoitustehtävää ratkaisuineen on ilmaisia. Loput avataan kertaostoksella: maksat kerran, ei kuukausimaksua kuten muualla. Ei kirjautumista, ei mainoksia. Tuloksesi pysyvät puhelimessa.</p>
+      <a class="button light" href="https://apps.apple.com/fi/app/id6814397251?pt=126693486&amp;ct=fi-start&amp;mt=8&amp;l=fi"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Lataa App Storesta</a>
+      <p class="note">Vaatii iPhonen, jossa on iOS 17 tai uudempi.</p>
+    </div>
+  </section>
+
+  <section class="block narrow more" id="about">
+    <div class="block-head">
+      <h2>Matriisitesteistä.</h2>
+      <p>Mikä formaatti on, miten tehtävää kannattaa lähestyä, ja vastauksia siihen, mitä usein kysytään.</p>
+    </div>
+    <div class="card">
+      <details id="what-is-a-matrix-test">
+        <summary>Mikä on matriisitesti?</summary>
+        <p>Matriisitesti, jota kutsutaan usein myös päättelytestiksi, abstraktin päättelyn testiksi tai soveltuvuustestiksi, mittaa kykyä nähdä kuvioissa säännönmukaisuuksia. Jokainen tehtävä on kolmen kertaa kolmen ruudun ruudukko. Kahdeksassa ruudussa on kuvioita, jotka noudattavat yhtä tai useampaa sääntöä, ja yhdeksäs puuttuu. Tehtävänä on löytää säännöt ja valita vaihtoehto, joka sopii tyhjään ruutuun.</p>
+        <p>Säännöt pätevät sekä riveillä että sarakkeissa ja ohjaavat kuvion eri osia: muotoa, määrää, kokoa, täyttöä, suuntaa, reunaviivoja tai liikkuvaa pistettä. Helpoimmissa tehtävissä on yksi sääntö. Vaikeimmissa on kolme tai neljä kerralla, ja vaihtoehdot eroavat vain yhdessä yksityiskohdassa.</p>
+        <p>Formaatti on yleinen rekrytoinnissa osana karsintaa ennen haastatteluja, ja sitä voi harjoitella. Se, joka on nähnyt formaatin aiemmin, ei käytä aikaa tehtävän hahmottamiseen ja menee testiin rauhallisemmin. Lue lisää sivuilta <a href="/fi/mika-on-matriisitesti.html">Mikä on matriisitesti</a> ja <a href="/fi/soveltuvuustesti.html">Päättelytestit rekrytoinnissa</a>.</p>
+      </details>
+      <details>
+        <summary>Menetelmä, joka auttaa</summary>
+        <ol>
+          <li>Jaa ruutu osiin: muoto, määrä, koko, täyttö, suunta, viivat, piste.</li>
+          <li>Etsi kunkin osan sääntö riveiltä 1 ja 2. Tarkista, että se pätee myös sarakkeissa.</li>
+          <li>Muodosta vastaus mielessäsi ennen kuin katsot vaihtoehtoja.</li>
+          <li>Karsi vaihtoehdot, jotka rikkovat sääntöä. Moni eroaa vain yhdessä yksityiskohdassa.</li>
+          <li>Käytä aikasi. Kiireessä tehty virhe maksaa enemmän kuin muutama lisäsekunti.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>Kuinka kauan päättelytestiin valmistautuminen vie?</summary>
+        <p>Formaatti tulee tutuksi muutamassa päivässä. Olennaista on nähdä kaikki sääntötyypit ja ratkaista muutama tehtävä aikaa vastaan. Muutama keskittynyt harjoituskerta antaa enemmän kuin viikkojen hajanainen harjoittelu.</p>
+      </details>
+      <details>
+        <summary>Voiko harjoittelu parantaa tulosta soveltuvuustestissä?</summary>
+        <p>Harjoittelu vaikuttaa tämäntyyppisissä tehtävissä. Se, joka tuntee formaatin, ei joudu opettelemaan sitä testin aikana, tekee vähemmän huolimattomuusvirheitä ja käyttää ajan paremmin. Kukaan ei voi luvata tulosta, ja sovelluksen taso on sovelluksen oma asteikko.</p>
+      </details>
+      <details>
+        <summary>Mikä ero on matriisitestillä, päättelytestillä ja soveltuvuustestillä?</summary>
+        <p>Sanoja käytetään ristiin. Soveltuvuustesti on laaja nimitys testeille, jotka mittaavat ajattelua. Päättelytesti on se osa, joka koskee säännönmukaisuuksia ja päättelyä. Matriisitesti on formaatti: kolme kertaa kolme kuvion ruudukko, josta yksi ruutu puuttuu.</p>
+      </details>
+      <details>
+        <summary>Mitä sääntöjä voi esiintyä?</summary>
+        <p>Sovelluksessa on kahdeksantoista sääntötyyppiä: vaiheittainen muutos, kolmen arvon jako, vakio, yhdistetyt kuviot, kumoutuvat osat, yhteiset osat, laskutoimitus määrillä, liike radalla, peilaus, koko ruudun kierto, sisäkkäiset kuviot, kulmien määrä, täyttöaste, ehdollinen sääntö, yhteisvaihtelu, paikoittainen yhdistely, kasvava askel sekä kierto ja vaihto ristissä. Ratkaisu kertoo, mitkä niistä olivat voimassa kussakin tehtävässä. <a href="/fi/saannot/">Jokaisella säännöllä on oma sivunsa ja ratkaistu esimerkki.</a></p>
+      </details>
+      <details id="logiktest-question">
+        <summary>Onko tämä hyvää harjoitusta päättelytestiin?</summary>
+        <p>Kuvio-osaan kyllä. Tehtävät ovat kolme kertaa kolme kuviota, joista yksi ruutu puuttuu, ja vaikeustaso nousee, kuten Matrigmassa. Numeerisia tai sanallisia tehtäviä sovelluksessa ei harjoitella. Päättelytesti: matriisit on riippumaton sovellus, eikä sillä ole yhteyttä yhteenkään testien tarjoajaan. Lue lisää formaatista kohdasta <a href="#logiktest">Hyvää harjoitusta matriisipohjaisiin päättelytesteihin</a>.</p>
+      </details>
+      <details>
+        <summary>Mitä sovellus maksaa?</summary>
+        <p>Viisi harjoitustehtävää on ilmaisia. Loput avataan kertaostoksella, ei tilausta. Hinta näkyy App Storessa.</p>
+      </details>
+      <details>
+        <summary>Mitä minusta tallennetaan?</summary>
+        <p>Tulokset ja tilastot pysyvät puhelimessa. Sovelluksessa ei ole tilejä eikä mainoksia. Se lähettää anonyymiä käyttötilastoa, jonka voit poistaa käytöstä. Tämä verkkosivusto ei käytä evästeitä eikä seurantaa. Katso <a href="/fi/tietosuojakaytanto.html">tietosuojakäytäntö</a>.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav class="footer-links" aria-label="Ennen testiä">
+    <span>Ennen testiä:</span>
+    <a href="/fi/matrigma-testi.html">Matrigma</a>
+    <a href="/fi/shl-testi.html">SHL</a>
+    <a href="/fi/ravenin-matriisit.html">Raven</a>
+    <a href="/fi/cubiks-logiks.html">Logiks</a>
+  </nav>
+  <nav>
+    <a href="/fi/tietosuojakaytanto.html">Tietosuojakäytäntö</a>
+    <a href="/fi/tuki.html">Tuki</a>
+    <a href="https://matristest.se/" hreflang="sv">Svenska</a>
+    <a href="/" hreflang="en">English</a>
+    <a href="/de/" hreflang="de">Deutsch</a>
+    <a href="/no/" hreflang="nb">Norsk</a>
+    <a href="/da/" hreflang="da">Dansk</a>
+    <a href="/nl/" hreflang="nl">Nederlands</a>
+    <a href="/fr/" hreflang="fr">Français</a>
+    <a href="/es/" hreflang="es">Español</a>
+    <a href="/pl/" hreflang="pl">Polski</a>
+  </nav>
+</footer>
+
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>

@@ -65,6 +65,15 @@
   ]
 }
 </script>
+<style>
+.worked .solved { margin: var(--space-snug) auto; max-width: 360px; }
+.worked .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: var(--space-snug) auto 0; padding: 0; list-style: none; max-width: 360px; }
+.worked .choices li { margin: 0; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.worked .choices .glyph { aspect-ratio: 1; padding: 6px; border: 1.5px solid var(--hairline); border-radius: 12px; background: var(--card); margin-bottom: 4px; color: var(--ink); }
+.worked .choices .glyph svg { color: var(--ink); opacity: 1; }
+.worked details { margin-top: var(--space-snug); }
+.worked .answer { font-weight: 600; }
+</style>
 <script src="/assets/lang.js?v=1" defer></script>
 </head>
 <body>
@@ -187,6 +196,40 @@
     </article>
   </section>
 
+  <section class="block narrow worked" id="example">
+    <article class="card prose">
+      <h2>So löst du eine Aufgabe.</h2>
+      <p>Ein Beispiel mit derselben Art von Regeln: acht Felder, eines leer, sechs Optionen. Versuche es selbst, bevor du die Lösung öffnest.</p>
+      <ol>
+        <li>Lies die oberste Zeile von links nach rechts. Was ändert sich, und wie?</li>
+        <li>Betrachte jede Eigenschaft für sich: Form, Anzahl, Füllung, Richtung. Oft ändern sich zwei Dinge gleichzeitig, jedes nach seiner eigenen Regel.</li>
+        <li>Prüfe die Spalten. Eine Regel, die in den Zeilen passt, aber nicht in den Spalten, ist die falsche Regel.</li>
+        <li>Lege fest, was in das leere Feld gehört, bevor du die Optionen ansiehst. Wähle dann die einzige, die zu allen Regeln passt.</li>
+      </ol>
+      <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},null],&quot;revealed&quot;:-1}' data-matrix-label="Matrix aus drei mal drei Feldern, das Feld unten rechts ist leer"></div>
+      <ol class="choices" aria-label="Sechs Antwortoptionen, A bis F">
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:3}'></div>A</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:2,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:5}'></div>B</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:5}'></div>C</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:3}'></div>D</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:4,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:5}'></div>E</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:3}'></div>F</li>
+      </ol>
+      <details>
+        <summary>Lösung anzeigen</summary>
+        <p class="answer">Die Lösung ist C.</p>
+        <ul>
+          <li>Die Größe ändert sich nach rechts nicht und nimmt nach unten um 1 Stufe zu.</li>
+          <li>Dreieck, Mondsichel und L-Form: Jedes davon kommt einmal in jeder Zeile und jeder Spalte vor.</li>
+          <li>Alles andere ist in allen Feldern gleich.</li>
+        </ul>
+        <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroL&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;crescent&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Dieselbe Matrix mit der Lösung"></div>
+        <p class="caption">Stufe 3 von 10 in der App. Regeln: Schrittweise Änderung, Verteilung von drei Werten.</p>
+      </details>
+      <p><a href="/de/testas-beispiele.html">Weitere gelöste Aufgaben, von leicht bis schwer</a></p>
+    </article>
+  </section>
+
   <section class="block narrow" id="prepare">
     <article class="card prose">
       <h2>So bereitest du dich auf die Figurenteile im TestAS vor.</h2>
@@ -292,6 +335,7 @@
     <a href="/de/matrigma-test.html">Matrigma</a>
     <a href="/de/alva-labs-logiktest.html">Alva Labs</a>
     <a href="/de/cubiks-logiks-test.html">Logiks</a>
+    <a href="/de/bundespolizei-einstellungstest.html">Bundespolizei</a>
   </nav>
   <nav>
     <a href="/de/datenschutz.html">Datenschutzerklärung</a>
@@ -300,10 +344,15 @@
     <a href="/" hreflang="en">English</a>
     <a href="/no/" hreflang="nb">Norsk</a>
     <a href="/da/" hreflang="da">Dansk</a>
+    <a href="/nl/" hreflang="nl">Nederlands</a>
+    <a href="/fr/" hreflang="fr">Français</a>
+    <a href="/es/" hreflang="es">Español</a>
+    <a href="/fi/" hreflang="fi">Suomi</a>
+    <a href="/pl/" hreflang="pl">Polski</a>
   </nav>
 </footer>
 
 </div>
-<script src="/assets/matrix.js?v=17" defer></script>
+<script src="/assets/matrix.js?v=18" defer></script>
 </body>
 </html>

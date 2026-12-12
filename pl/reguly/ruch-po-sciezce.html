@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruch po ścieżce: jak działa ta reguła w teście matryc</title>
+<meta name="description" content="Ruch po ścieżce: kropka albo strzałka przesuwa się o tyle samo kroków z komórki na komórkę, wzdłuż krawędzi albo wokół środka. Rozwiązany przykład z odpowiedzią.">
+<link rel="canonical" href="https://matrixreasoning.app/pl/reguly/ruch-po-sciezce.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/regler/rorelse-langs-bana.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/movement-along-a-path.html">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/bewegung-entlang-einer-bahn.html">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/bevegelse-langs-bane.html">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/bevaegelse-langs-en-bane.html">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/beweging-langs-een-baan.html">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/deplacement-le-long-d-un-trace.html">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/movimiento-por-una-trayectoria.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/liike-radalla.html">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/ruch-po-sciezce.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/movement-along-a-path.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Test matryc: trening logiki">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Ruch po ścieżce: jak działa ta reguła w teście matryc">
+<meta property="og:description" content="Ruch po ścieżce: kropka albo strzałka przesuwa się o tyle samo kroków z komórki na komórkę, wzdłuż krawędzi albo wokół środka. Rozwiązany przykład z odpowiedzią.">
+<meta property="og:url" content="https://matrixreasoning.app/pl/reguly/ruch-po-sciezce.html">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Menu główne">
+  <a class="wordmark" href="/pl/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Test matryc: trening logiki</span></a>
+  <div class="links"><a href="/pl/#try">Wypróbuj zadanie</a><a href="/pl/reguly/">Reguły</a><a href="/pl/test-matryc.html">O teście matryc</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Język"><span lang="pl">PL</span><a href="/rules/movement-along-a-path.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/pl/app/id6814397251?pt=126693486&amp;ct=pl-reguly-ruch-po-sciezce&amp;mt=8&amp;l=pl"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Wypróbuj za darmo</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">Typ reguły w teście matryc</p>
+    <h1>Ruch po ścieżce</h1>
+  </header>
+
+  <div class="narrow">
+  <article class="card prose">
+    <h2>Jak działa reguła</h2>
+    <p>Coś przesuwa się o tyle samo kroków z komórki na komórkę: kropka wędrująca wzdłuż krawędzi, strzałki obracające się o stałą liczbę stopni, figura zmieniająca miejsce w siatce. Kierunek może być inny w prawo, a inny w dół.</p>
+    <p>To reguła o położeniu, nie o kształcie. Figura jest taka sama w każdej komórce; zmienia się tylko to, gdzie stoi albo w którą stronę wskazuje. Kto patrzy na to, co jest narysowane, a nie gdzie, przeocza ją.</p>
+  </article>
+
+  <section class="card example" aria-labelledby="exempel">
+    <h2 id="exempel">Rozwiązany przykład</h2>
+    <p class="caption">Prawa dolna komórka to odpowiedź, zaznaczona. Wyjaśnienie pod matrycą to ten sam tekst, który podaje aplikacja.</p>
+    <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:7,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:2,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:8,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:1,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:3,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:2,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:4,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Rozwiązana matryca trzy na trzy komórki"></div>
+    <h3>Reguły w przykładzie</h3>
+    <ul>
+      <li>Figura stoi na jednym z dziewięciu miejsc w komórce. Miejsca liczy się tak, jak się czyta: od lewej do prawej, wiersz po wierszu, a po ostatnim znów jest pierwsze. Figura przesuwa się o 2 miejsca do przodu z każdą komórką w prawo i o 1 z każdą komórką w dół.</li>
+      <li>Wszystko inne jest takie samo we wszystkich komórkach.</li>
+    </ul>
+    <p class="caption">Poziom 1 w aplikacji. Ten sam przykład aplikacja pokazuje po błędnej odpowiedzi przy tej regule. Reguły w przykładzie: Ruch po ścieżce.</p>
+  </section>
+
+  <section class="card prose">
+    <h2>Jak ją rozpoznać</h2>
+    <ol>
+      <li>Śledź wzrokiem kropkę albo strzałkę w pierwszym wierszu. Czy za każdym razem przesuwa się o tyle samo?</li>
+      <li>Zrób to samo w dół w pierwszej kolumnie. Krok może tam być inny.</li>
+      <li>Przesuń drugą komórkę ostatniego wiersza o jeden krok dalej. To jest pusta komórka.</li>
+    </ol>
+    <p class="caption">Więcej o formacie: <a href="/pl/test-matryc.html">czym jest test matryc</a> i <a href="/pl/test-logiczny.html">jak testy logiczne są używane w rekrutacji</a>.</p>
+  </section>
+
+  <nav class="pager" aria-label="Wszystkie reguły">
+    <a class="prev" href="/pl/reguly/dzialania-na-liczbie.html"><span>Poprzednia reguła</span><strong>Działania na liczbie</strong></a>
+    <a class="all" href="/pl/reguly/">Wszystkie reguły</a>
+    <a class="next" href="/pl/reguly/odbicie-lustrzane.html"><span>Następna reguła</span><strong>Odbicie lustrzane</strong></a>
+  </nav>
+  </div>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Ćwicz na poważnie.</h2>
+      <p>W aplikacji zadania powstają na telefonie, a odpowiedź wyjaśnia każdą regułę. Pięć zadań jest darmowych; resztę odblokowuje jednorazowy zakup.</p>
+      <a class="button light" href="https://apps.apple.com/pl/app/id6814397251?pt=126693486&amp;ct=pl-reguly-ruch-po-sciezce&amp;mt=8&amp;l=pl"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Pobierz w App Store</a>
+      <p class="note">Wymaga iPhone’a z iOS 17 lub nowszym.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav>
+    <a href="/pl/">Strona główna</a>
+    <a href="/pl/polityka-prywatnosci.html">Polityka prywatności</a>
+    <a href="/pl/pomoc.html">Pomoc</a>
+    <a href="https://matristest.se/regler/rorelse-langs-bana.html" hreflang="sv">Svenska</a>
+    <a href="/rules/movement-along-a-path.html" hreflang="en">English</a>
+    <a href="/de/regeln/bewegung-entlang-einer-bahn.html" hreflang="de">Deutsch</a>
+    <a href="/no/regler/bevegelse-langs-bane.html" hreflang="nb">Norsk</a>
+    <a href="/da/regler/bevaegelse-langs-en-bane.html" hreflang="da">Dansk</a>
+    <a href="/nl/regels/beweging-langs-een-baan.html" hreflang="nl">Nederlands</a>
+    <a href="/fr/regles/deplacement-le-long-d-un-trace.html" hreflang="fr">Français</a>
+    <a href="/es/reglas/movimiento-por-una-trayectoria.html" hreflang="es">Español</a>
+    <a href="/fi/saannot/liike-radalla.html" hreflang="fi">Suomi</a>
+  </nav>
+</footer>
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>

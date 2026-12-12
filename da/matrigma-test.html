@@ -11,6 +11,7 @@
 <link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/matrigma-test.html">
 <link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/matrigma-test.html">
 <link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/matrigma-test.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/matrigma-testi.html">
 <link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/matrigma-test.html">
 <meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
@@ -77,6 +78,15 @@
   ]
 }
 </script>
+<style>
+.worked .solved { margin: var(--space-snug) auto; max-width: 360px; }
+.worked .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: var(--space-snug) auto 0; padding: 0; list-style: none; max-width: 360px; }
+.worked .choices li { margin: 0; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.worked .choices .glyph { aspect-ratio: 1; padding: 6px; border: 1.5px solid var(--hairline); border-radius: 12px; background: var(--card); margin-bottom: 4px; color: var(--ink); }
+.worked .choices .glyph svg { color: var(--ink); opacity: 1; }
+.worked details { margin-top: var(--space-snug); }
+.worked .answer { font-weight: 600; }
+</style>
 <script src="/assets/lang.js?v=1" defer></script>
 </head>
 <body>
@@ -199,6 +209,40 @@
     </article>
   </section>
 
+  <section class="block narrow worked" id="example">
+    <article class="card prose">
+      <h2>Sådan løser du en opgave.</h2>
+      <p>Et eksempel med samme slags regler: otte felter, ét tomt, seks svarmuligheder. Prøv selv, før du åbner løsningen.</p>
+      <ol>
+        <li>Læs den øverste række fra venstre mod højre. Hvad ændrer sig, og hvordan?</li>
+        <li>Se på én egenskab ad gangen: form, antal, udfyldning, retning. Ofte ændrer to ting sig samtidig, hver efter sin egen regel.</li>
+        <li>Tjek mod kolonnerne. En regel, der passer i rækkerne, men ikke i kolonnerne, er den forkerte regel.</li>
+        <li>Beslut, hvad der skal stå i det tomme felt, før du ser på svarmulighederne. Vælg så den eneste, der passer med alle reglerne.</li>
+      </ol>
+      <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},null],&quot;revealed&quot;:-1}' data-matrix-label="Matrix med tre gange tre felter, hvor feltet nederst til højre er tomt"></div>
+      <ol class="choices" aria-label="Seks svarmuligheder, A til F">
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1}'></div>A</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>B</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>C</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1}'></div>D</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:5}'></div>E</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3}'></div>F</li>
+      </ol>
+      <details>
+        <summary>Vis løsningen</summary>
+        <p class="answer">Svaret er C.</p>
+        <ul>
+          <li>Tomt, udfyldt og stribet optræder hver én gang i hver række og hver kolonne.</li>
+          <li>Størrelsen bliver 1 trin større mod højre og ændres ikke nedad.</li>
+          <li>Alt andet er ens i alle felter.</li>
+        </ul>
+        <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Den samme matrix med svaret på plads"></div>
+        <p class="caption">Niveau 3 af 10 i appen. Regler: Fordeling af tre, Trinvis ændring.</p>
+      </details>
+      <p><a href="/da/matrigma-test-eksempler.html">Flere løste opgaver, fra let til svær</a></p>
+    </article>
+  </section>
+
   <section class="block narrow" id="prepare">
     <article class="card prose">
       <h2>Sådan forbereder du dig til Matrigma.</h2>
@@ -307,6 +351,7 @@
     <a href="/da/raven-matricer.html">Raven</a>
     <a href="/da/alva-labs-logiktest.html">Alva Labs</a>
     <a href="/da/cubiks-logiks.html">Logiks</a>
+    <a href="/da/politiets-matricetest.html">Politiet</a>
   </nav>
   <nav>
     <a href="/da/privatlivspolitik.html">Privatlivspolitik</a>
@@ -315,10 +360,15 @@
     <a href="/matrigma-test.html" hreflang="en">English</a>
     <a href="/de/matrigma-test.html" hreflang="de">Deutsch</a>
     <a href="/no/matrigma-test.html" hreflang="nb">Norsk</a>
+    <a href="/nl/" hreflang="nl">Nederlands</a>
+    <a href="/fr/" hreflang="fr">Français</a>
+    <a href="/es/" hreflang="es">Español</a>
+    <a href="/fi/matrigma-testi.html" hreflang="fi">Suomi</a>
+    <a href="/pl/" hreflang="pl">Polski</a>
   </nav>
 </footer>
 
 </div>
-<script src="/assets/matrix.js?v=17" defer></script>
+<script src="/assets/matrix.js?v=18" defer></script>
 </body>
 </html>

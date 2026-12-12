@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinatie per plek: zo werkt de regel in een matrixtest</title>
+<meta name="description" content="Combinatie per plek: het derde vak wordt plek voor plek uit de eerste twee berekend met een tabel. De regel die de moeilijkere matrixtests van de makkelijkere scheidt. Uitgewerkt voorbeeld met uitleg.">
+<link rel="canonical" href="https://matrixreasoning.app/nl/regels/combinatie-per-plek.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/regler/platsoperator.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/slot-by-slot-combination.html">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/platzweise-verknuepfung.html">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/plass-for-plass.html">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/plads-for-plads.html">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/combinatie-per-plek.html">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/combinaison-par-emplacement.html">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/combinacion-hueco-a-hueco.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/paikoittainen-yhdistely.html">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/laczenie-miejsce-po-miejscu.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/slot-by-slot-combination.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Capaciteitentest Trainer">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Combinatie per plek: zo werkt de regel in een matrixtest">
+<meta property="og:description" content="Combinatie per plek: het derde vak wordt plek voor plek uit de eerste twee berekend met een tabel. De regel die de moeilijkere matrixtests van de makkelijkere scheidt. Uitgewerkt voorbeeld met uitleg.">
+<meta property="og:url" content="https://matrixreasoning.app/nl/regels/combinatie-per-plek.html">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Hoofdmenu">
+  <a class="wordmark" href="/nl/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Capaciteitentest Trainer</span></a>
+  <div class="links"><a href="/nl/#try">Probeer een opgave</a><a href="/nl/regels/">De regels</a><a href="/nl/abstract-redeneren.html">Over matrixtests</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Taal"><span lang="nl">NL</span><a href="/rules/slot-by-slot-combination.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/nl/app/id6814397251?pt=126693486&amp;ct=nl-regels-combinatie-per-plek&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Probeer gratis</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">Regeltype in matrixtests</p>
+    <h1>Combinatie per plek</h1>
+  </header>
+
+  <div class="narrow">
+  <article class="card prose">
+    <h2>Zo werkt de regel</h2>
+    <p>Elk vak heeft drie plekken op een rij met elk één symbool, of leeg. Het derde vak wordt plek voor plek uit de eerste twee berekend: één symbool is neutraal en verandert niets, twee gelijke symbolen worden het neutrale, en twee verschillende van de andere drie worden het derde. Het antwoord zegt welk symbool neutraal is en welke de andere drie zijn. De regel geldt tegelijk in rijen en kolommen.</p>
+    <p>Dit is de regel die de moeilijkere tests moeilijk maakt: de tabel valt niet te raden, je moet hem aflezen uit de volledige rijen. Zoek een rij waarin twee gelijke symbolen op dezelfde plek staan in de eerste twee vakken, en kijk wat daar in het derde staat. Dat is het neutrale symbool. De rest volgt.</p>
+  </article>
+
+  <section class="card example" aria-labelledby="exempel">
+    <h2 id="exempel">Uitgewerkt voorbeeld</h2>
+    <p class="caption">Het vak rechtsonder is het antwoord, gemarkeerd. De uitleg onder de matrix is dezelfde tekst die de app geeft.</p>
+    <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;diamond&quot;,&quot;slot3&quot;:&quot;flagLeft&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagLeft&quot;,&quot;slot3&quot;:&quot;flagRight&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;diamond&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;diamond&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;flagLeft&quot;,&quot;slot3&quot;:&quot;flagRight&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;square&quot;}],&quot;revealed&quot;:8}' data-matrix-label="Uitgewerkte matrix van drie bij drie vakken"></div>
+    <h3>Regels in het voorbeeld</h3>
+    <ul>
+      <li>De figuur wisselt tussen staand en liggend bij elke stap naar rechts en elke stap naar beneden.</li>
+      <li>Het derde vak wordt plek voor plek uit de eerste twee afgeleid: twee gelijke tekens worden een vlag naar links, een vlag naar links verandert niets, en twee verschillende uit een vierkant, een ruit en een vlag naar rechts worden het derde. Dit geldt in rijen en kolommen.</li>
+      <li>Al het andere is in elk vak hetzelfde.</li>
+    </ul>
+    <p class="caption">Niveau 4 in de app. Hetzelfde voorbeeld verschijnt in de app na een fout antwoord op deze regel. Regels in het voorbeeld: Beweging langs een baan, Combinatie per plek.</p>
+  </section>
+
+  <section class="card prose">
+    <h2>Zo herken je hem</h2>
+    <ol>
+      <li>Zoek een volledige rij waarin hetzelfde symbool op dezelfde plek staat in vak één en twee. Het symbool op die plek in vak drie is het neutrale.</li>
+      <li>Zoek een plek waar het neutrale symbool in één vak staat: het symbool in het andere vak blijft dan staan in vak drie. Twee verschillende symbolen geven het derde.</li>
+      <li>Bereken het lege vak plek voor plek vanuit de laatste rij, en controleer met de laatste kolom. Beide moeten hetzelfde vak geven.</li>
+    </ol>
+    <p class="caption">Meer over het formaat: <a href="/nl/abstract-redeneren.html">wat een matrixtest is</a> en <a href="/nl/capaciteitentest.html">hoe capaciteitentests bij sollicitaties worden gebruikt</a>.</p>
+  </section>
+
+  <nav class="pager" aria-label="Alle regels">
+    <a class="prev" href="/nl/regels/samenhang.html"><span>Vorige regel</span><strong>Samenhang</strong></a>
+    <a class="all" href="/nl/regels/">Alle regels</a>
+    <a class="next" href="/nl/regels/groeiende-stap.html"><span>Volgende regel</span><strong>Groeiende stap</strong></a>
+  </nav>
+  </div>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Oefen het echt.</h2>
+      <p>In de app worden de opgaven op de telefoon gemaakt en legt het antwoord elke regel uit. Vijf opgaven zijn gratis; de rest ontgrendel je met een eenmalige aankoop.</p>
+      <a class="button light" href="https://apps.apple.com/nl/app/id6814397251?pt=126693486&amp;ct=nl-regels-combinatie-per-plek&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download in de App Store</a>
+      <p class="note">Vereist een iPhone met iOS 17 of nieuwer.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav>
+    <a href="/nl/">Start</a>
+    <a href="/nl/privacybeleid.html">Privacybeleid</a>
+    <a href="/nl/support.html">Support</a>
+    <a href="https://matristest.se/regler/platsoperator.html" hreflang="sv">Svenska</a>
+    <a href="/rules/slot-by-slot-combination.html" hreflang="en">English</a>
+    <a href="/de/regeln/platzweise-verknuepfung.html" hreflang="de">Deutsch</a>
+    <a href="/no/regler/plass-for-plass.html" hreflang="nb">Norsk</a>
+    <a href="/da/regler/plads-for-plads.html" hreflang="da">Dansk</a>
+    <a href="/fr/regles/combinaison-par-emplacement.html" hreflang="fr">Français</a>
+    <a href="/es/reglas/combinacion-hueco-a-hueco.html" hreflang="es">Español</a>
+    <a href="/fi/saannot/paikoittainen-yhdistely.html" hreflang="fi">Suomi</a>
+    <a href="/pl/reguly/laczenie-miejsce-po-miejscu.html" hreflang="pl">Polski</a>
+  </nav>
+</footer>
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>

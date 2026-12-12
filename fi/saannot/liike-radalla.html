@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liike radalla: näin sääntö toimii matriisitestissä</title>
+<meta name="description" content="Liike radalla: piste tai nuoli siirtyy yhtä monta askelta ruudusta toiseen, reunaa pitkin tai keskipisteen ympäri. Ratkaistu esimerkki ja selitys.">
+<link rel="canonical" href="https://matrixreasoning.app/fi/saannot/liike-radalla.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/regler/rorelse-langs-bana.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/movement-along-a-path.html">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/bewegung-entlang-einer-bahn.html">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/bevegelse-langs-bane.html">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/bevaegelse-langs-en-bane.html">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/beweging-langs-een-baan.html">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/deplacement-le-long-d-un-trace.html">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/movimiento-por-una-trayectoria.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/liike-radalla.html">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/ruch-po-sciezce.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/movement-along-a-path.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Päättelytesti: matriisit">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:title" content="Liike radalla: näin sääntö toimii matriisitestissä">
+<meta property="og:description" content="Liike radalla: piste tai nuoli siirtyy yhtä monta askelta ruudusta toiseen, reunaa pitkin tai keskipisteen ympäri. Ratkaistu esimerkki ja selitys.">
+<meta property="og:url" content="https://matrixreasoning.app/fi/saannot/liike-radalla.html">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Päävalikko">
+  <a class="wordmark" href="/fi/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Päättelytesti: matriisit</span></a>
+  <div class="links"><a href="/fi/#try">Kokeile tehtävää</a><a href="/fi/saannot/">Säännöt</a><a href="/fi/mika-on-matriisitesti.html">Matriisitesteistä</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Kieli"><span lang="fi">FI</span><a href="/rules/movement-along-a-path.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/fi/app/id6814397251?pt=126693486&amp;ct=fi-saannot-liike-radalla&amp;mt=8&amp;l=fi"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Kokeile ilmaiseksi</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">Matriisitestin sääntötyyppi</p>
+    <h1>Liike radalla</h1>
+  </header>
+
+  <div class="narrow">
+  <article class="card prose">
+    <h2>Näin sääntö toimii</h2>
+    <p>Jokin siirtyy yhtä monta askelta ruudusta toiseen: piste, joka kiertää reunaa pitkin, nuolet, jotka kääntyvät tietyn määrän asteita, kuvio, joka vaihtaa paikkaa ruudukossa. Suunta voi olla oikealle mentäessä yksi ja alaspäin mentäessä toinen.</p>
+    <p>Sääntö koskee sijaintia, ei muotoa. Kuvio on jokaisessa ruudussa sama; vain sen paikka tai suunta muuttuu. Se, joka katsoo, mitä on piirretty, eikä sitä, mihin, ohittaa säännön.</p>
+  </article>
+
+  <section class="card example" aria-labelledby="exempel">
+    <h2 id="exempel">Ratkaistu esimerkki</h2>
+    <p class="caption">Oikean alakulman ruutu on vastaus, ja se on merkitty. Matriisin alla oleva selitys on sama teksti, jonka sovellus antaa.</p>
+    <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:7,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:2,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:8,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:1,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:3,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:2,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;placement&quot;:4,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Ratkaistu matriisi, kolme kertaa kolme ruutua"></div>
+    <h3>Esimerkin säännöt</h3>
+    <ul>
+      <li>Kuvio on yhdessä ruudun yhdeksästä paikasta. Paikat lasketaan lukusuunnassa, vasemmalta oikealle ja rivi kerrallaan, ja viimeisen jälkeen tulee taas ensimmäinen. Kuvio siirtyy eteenpäin: 2 paikkaa aina kun siirrytään ruutu oikealle ja 1 aina kun siirrytään ruutu alaspäin.</li>
+      <li>Kaikki muu on samanlaista kaikissa ruuduissa.</li>
+    </ul>
+    <p class="caption">Taso 1 sovelluksessa. Sovellus näyttää saman esimerkin, kun tähän sääntöön on vastattu väärin. Esimerkin säännöt: Liike radalla.</p>
+  </section>
+
+  <section class="card prose">
+    <h2>Näin tunnistat sen</h2>
+    <ol>
+      <li>Seuraa pistettä tai nuolta katseellasi ensimmäistä riviä pitkin. Siirtyykö se joka kerta yhtä pitkän matkan?</li>
+      <li>Tee sama alaspäin ensimmäisessä sarakkeessa. Askel voi olla siellä eri.</li>
+      <li>Siirrä viimeisen rivin toista ruutua vielä yksi askel. Se on tyhjä ruutu.</li>
+    </ol>
+    <p class="caption">Lisää formaatista: <a href="/fi/mika-on-matriisitesti.html">mikä matriisitesti on</a> ja <a href="/fi/soveltuvuustesti.html">miten päättelytestejä käytetään rekrytoinnissa</a>.</p>
+  </section>
+
+  <nav class="pager" aria-label="Kaikki säännöt">
+    <a class="prev" href="/fi/saannot/laskutoimitus-maarilla.html"><span>Edellinen sääntö</span><strong>Laskutoimitus määrillä</strong></a>
+    <a class="all" href="/fi/saannot/">Kaikki säännöt</a>
+    <a class="next" href="/fi/saannot/peilaus.html"><span>Seuraava sääntö</span><strong>Peilaus</strong></a>
+  </nav>
+  </div>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Harjoittele kunnolla.</h2>
+      <p>Sovelluksessa tehtävät luodaan puhelimessa, ja selitys käy läpi jokaisen säännön. Viisi tehtävää on ilmaisia; loput avautuvat kertaostoksella.</p>
+      <a class="button light" href="https://apps.apple.com/fi/app/id6814397251?pt=126693486&amp;ct=fi-saannot-liike-radalla&amp;mt=8&amp;l=fi"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Lataa App Storesta</a>
+      <p class="note">Vaatii iPhonen, jossa on iOS 17 tai uudempi.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav>
+    <a href="/fi/">Etusivu</a>
+    <a href="/fi/tietosuojakaytanto.html">Tietosuojakäytäntö</a>
+    <a href="/fi/tuki.html">Tuki</a>
+    <a href="https://matristest.se/regler/rorelse-langs-bana.html" hreflang="sv">Svenska</a>
+    <a href="/rules/movement-along-a-path.html" hreflang="en">English</a>
+    <a href="/de/regeln/bewegung-entlang-einer-bahn.html" hreflang="de">Deutsch</a>
+    <a href="/no/regler/bevegelse-langs-bane.html" hreflang="nb">Norsk</a>
+    <a href="/da/regler/bevaegelse-langs-en-bane.html" hreflang="da">Dansk</a>
+    <a href="/nl/regels/beweging-langs-een-baan.html" hreflang="nl">Nederlands</a>
+    <a href="/fr/regles/deplacement-le-long-d-un-trace.html" hreflang="fr">Français</a>
+    <a href="/es/reglas/movimiento-por-una-trayectoria.html" hreflang="es">Español</a>
+    <a href="/pl/reguly/ruch-po-sciezce.html" hreflang="pl">Polski</a>
+  </nav>
+</footer>
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>

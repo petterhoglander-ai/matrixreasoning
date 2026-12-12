@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinaison par emplacement: comment fonctionne la règle dans un test de matrices</title>
+<meta name="description" content="Combinaison par emplacement : la troisième case se calcule emplacement par emplacement à partir des deux premières, avec une table. La règle qui sépare les tests de matrices difficiles des plus faciles. Exemple corrigé avec explication.">
+<link rel="canonical" href="https://matrixreasoning.app/fr/regles/combinaison-par-emplacement.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/regler/platsoperator.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/slot-by-slot-combination.html">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/platzweise-verknuepfung.html">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/plass-for-plass.html">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/plads-for-plads.html">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/combinatie-per-plek.html">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/combinaison-par-emplacement.html">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/combinacion-hueco-a-hueco.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/paikoittainen-yhdistely.html">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/laczenie-miejsce-po-miejscu.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/slot-by-slot-combination.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Test psychotechnique: matrices">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Combinaison par emplacement: comment fonctionne la règle dans un test de matrices">
+<meta property="og:description" content="Combinaison par emplacement : la troisième case se calcule emplacement par emplacement à partir des deux premières, avec une table. La règle qui sépare les tests de matrices difficiles des plus faciles. Exemple corrigé avec explication.">
+<meta property="og:url" content="https://matrixreasoning.app/fr/regles/combinaison-par-emplacement.html">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Menu principal">
+  <a class="wordmark" href="/fr/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Test psychotechnique: matrices</span></a>
+  <div class="links"><a href="/fr/#try">Essayer un exercice</a><a href="/fr/regles/">Les règles</a><a href="/fr/test-de-matrices.html">Le test de matrices</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Langue"><span lang="fr">FR</span><a href="/rules/slot-by-slot-combination.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/fr/app/id6814397251?pt=126693486&amp;ct=fr-regles-combinaison-par-empl&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Essayer gratuitement</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">Type de règle des tests de matrices</p>
+    <h1>Combinaison par emplacement</h1>
+  </header>
+
+  <div class="narrow">
+  <article class="card prose">
+    <h2>Comment fonctionne la règle</h2>
+    <p>Chaque case a trois emplacements alignés, chacun avec un symbole ou vide. La troisième case se calcule emplacement par emplacement à partir des deux premières : un symbole est neutre et ne change rien, deux symboles identiques donnent le neutre, et deux symboles différents parmi les trois autres donnent le troisième. La correction indique quel symbole est neutre et quels sont les trois autres. La règle vaut à la fois dans les lignes et dans les colonnes.</p>
+    <p>C&#x27;est la règle qui rend difficiles les tests difficiles : la table ne se devine pas, elle se lit dans les lignes complètes. Cherchez une ligne où deux symboles identiques occupent le même emplacement dans les deux premières cases, et regardez ce qui se trouve à cet endroit dans la troisième. C&#x27;est le symbole neutre. Le reste suit.</p>
+  </article>
+
+  <section class="card example" aria-labelledby="exempel">
+    <h2 id="exempel">Exemple corrigé</h2>
+    <p class="caption">La case en bas à droite est la réponse, mise en évidence. La correction sous la matrice est le même texte que celui de l'app.</p>
+    <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;diamond&quot;,&quot;slot3&quot;:&quot;flagLeft&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagLeft&quot;,&quot;slot3&quot;:&quot;flagRight&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;diamond&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;diamond&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;flagLeft&quot;,&quot;slot3&quot;:&quot;flagRight&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;square&quot;}],&quot;revealed&quot;:8}' data-matrix-label="Matrice corrigée de trois cases sur trois"></div>
+    <h3>Règles de l'exemple</h3>
+    <ul>
+      <li>La figure alterne entre debout et couchée à chaque case vers la droite et à chaque case vers le bas.</li>
+      <li>La troisième case se calcule emplacement par emplacement à partir des deux premières : deux symboles identiques donnent un drapeau tourné vers la gauche, un drapeau tourné vers la gauche ne change rien, et deux symboles différents parmi un carré, un losange et un drapeau tourné vers la droite donnent le troisième. C&#x27;est le cas dans les lignes et les colonnes.</li>
+      <li>Tout le reste est identique dans toutes les cases.</li>
+    </ul>
+    <p class="caption">Niveau 4 dans l&#x27;app. Le même exemple s&#x27;affiche dans l&#x27;app après une mauvaise réponse sur cette règle. Règles de l'exemple: Déplacement le long d&#x27;un tracé, Combinaison par emplacement.</p>
+  </section>
+
+  <section class="card prose">
+    <h2>Comment la reconnaître</h2>
+    <ol>
+      <li>Trouvez une ligne complète où le même symbole occupe le même emplacement dans les cases un et deux. Le symbole à cet emplacement dans la case trois est le neutre.</li>
+      <li>Trouvez un emplacement où le symbole neutre se trouve dans une case : le symbole de l&#x27;autre case doit rester dans la case trois. Deux symboles différents donnent le troisième.</li>
+      <li>Déduisez la case vide emplacement par emplacement à partir de la dernière ligne, et vérifiez avec la dernière colonne. Les deux doivent donner la même case.</li>
+    </ol>
+    <p class="caption">En savoir plus sur le format : <a href="/fr/test-de-matrices.html">ce qu'est un test de matrices</a> et <a href="/fr/test-psychotechnique.html">comment les tests psychotechniques sont utilisés dans le recrutement</a>.</p>
+  </section>
+
+  <nav class="pager" aria-label="Toutes les règles">
+    <a class="prev" href="/fr/regles/covariation.html"><span>Règle précédente</span><strong>Covariation</strong></a>
+    <a class="all" href="/fr/regles/">Toutes les règles</a>
+    <a class="next" href="/fr/regles/pas-croissant.html"><span>Règle suivante</span><strong>Pas croissant</strong></a>
+  </nav>
+  </div>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Entraînez-vous pour de bon.</h2>
+      <p>Dans l'app, les exercices sont générés sur le téléphone et la correction explique chaque règle. Cinq exercices sont gratuits ; le reste se débloque avec un achat unique.</p>
+      <a class="button light" href="https://apps.apple.com/fr/app/id6814397251?pt=126693486&amp;ct=fr-regles-combinaison-par-empl&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Télécharger dans l'App Store</a>
+      <p class="note">Nécessite un iPhone sous iOS 17 ou version ultérieure.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav>
+    <a href="/fr/">Accueil</a>
+    <a href="/fr/politique-de-confidentialite.html">Politique de confidentialité</a>
+    <a href="/fr/support.html">Assistance</a>
+    <a href="https://matristest.se/regler/platsoperator.html" hreflang="sv">Svenska</a>
+    <a href="/rules/slot-by-slot-combination.html" hreflang="en">English</a>
+    <a href="/de/regeln/platzweise-verknuepfung.html" hreflang="de">Deutsch</a>
+    <a href="/no/regler/plass-for-plass.html" hreflang="nb">Norsk</a>
+    <a href="/da/regler/plads-for-plads.html" hreflang="da">Dansk</a>
+    <a href="/nl/regels/combinatie-per-plek.html" hreflang="nl">Nederlands</a>
+    <a href="/es/reglas/combinacion-hueco-a-hueco.html" hreflang="es">Español</a>
+    <a href="/fi/saannot/paikoittainen-yhdistely.html" hreflang="fi">Suomi</a>
+    <a href="/pl/reguly/laczenie-miejsce-po-miejscu.html" hreflang="pl">Polski</a>
+  </nav>
+</footer>
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>

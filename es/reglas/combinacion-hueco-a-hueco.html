@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combinación hueco a hueco: cómo funciona la regla en los tests de matrices</title>
+<meta name="description" content="Combinación hueco a hueco: la tercera celda se calcula hueco a hueco a partir de las dos primeras con una tabla. La regla que separa los tests de matrices más difíciles de los más fáciles. Ejemplo resuelto con explicación.">
+<link rel="canonical" href="https://matrixreasoning.app/es/reglas/combinacion-hueco-a-hueco.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/regler/platsoperator.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/slot-by-slot-combination.html">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/platzweise-verknuepfung.html">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/plass-for-plass.html">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/plads-for-plads.html">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/combinatie-per-plek.html">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/combinaison-par-emplacement.html">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/combinacion-hueco-a-hueco.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/paikoittainen-yhdistely.html">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/laczenie-miejsce-po-miejscu.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/slot-by-slot-combination.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Psicotécnicos: matrices">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Combinación hueco a hueco: cómo funciona la regla en los tests de matrices">
+<meta property="og:description" content="Combinación hueco a hueco: la tercera celda se calcula hueco a hueco a partir de las dos primeras con una tabla. La regla que separa los tests de matrices más difíciles de los más fáciles. Ejemplo resuelto con explicación.">
+<meta property="og:url" content="https://matrixreasoning.app/es/reglas/combinacion-hueco-a-hueco.html">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Menú principal">
+  <a class="wordmark" href="/es/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Psicotécnicos: matrices</span></a>
+  <div class="links"><a href="/es/#try">Prueba un ejercicio</a><a href="/es/reglas/">Las reglas</a><a href="/es/que-es-un-test-de-matrices.html">Sobre los tests de matrices</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Idioma"><span lang="es">ES</span><a href="/rules/slot-by-slot-combination.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/es/app/id6814397251?pt=126693486&amp;ct=es-reglas-combinacion-hueco-a-&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Pruébala gratis</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">Tipo de regla en los tests de matrices</p>
+    <h1>Combinación hueco a hueco</h1>
+  </header>
+
+  <div class="narrow">
+  <article class="card prose">
+    <h2>Cómo funciona la regla</h2>
+    <p>Cada celda tiene tres huecos en fila con un símbolo cada uno, o vacíos. La tercera celda se calcula hueco a hueco a partir de las dos primeras: un símbolo es neutro y no cambia nada, dos símbolos iguales dan el neutro, y dos símbolos distintos entre los otros tres dan el tercero. La explicación dice qué símbolo es el neutro y cuáles son los otros tres. La regla se cumple a la vez en filas y columnas.</p>
+    <p>Esta es la regla que hace difíciles los tests más difíciles: la tabla no se puede adivinar, hay que leerla en las filas completas. Busca una fila en la que haya dos símbolos iguales en el mismo hueco de las dos primeras celdas, y mira qué hay ahí en la tercera. Ese es el símbolo neutro. Lo demás viene solo.</p>
+  </article>
+
+  <section class="card example" aria-labelledby="exempel">
+    <h2 id="exempel">Ejemplo resuelto</h2>
+    <p class="caption">La celda de abajo a la derecha es la respuesta, marcada. La explicación bajo la matriz es el mismo texto que da la app.</p>
+    <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;diamond&quot;,&quot;slot3&quot;:&quot;flagLeft&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagLeft&quot;,&quot;slot3&quot;:&quot;flagRight&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;diamond&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;square&quot;,&quot;slot3&quot;:&quot;square&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;flagLeft&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;diamond&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;horizontal&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;flagLeft&quot;,&quot;slot3&quot;:&quot;flagRight&quot;},{&quot;lines&quot;:0,&quot;orientation&quot;:&quot;vertical&quot;,&quot;slot1&quot;:&quot;square&quot;,&quot;slot2&quot;:&quot;flagRight&quot;,&quot;slot3&quot;:&quot;square&quot;}],&quot;revealed&quot;:8}' data-matrix-label="Matriz resuelta de tres por tres celdas"></div>
+    <h3>Reglas del ejemplo</h3>
+    <ul>
+      <li>La figura alterna entre vertical y horizontal con cada paso hacia la derecha y con cada paso hacia abajo.</li>
+      <li>La tercera celda se calcula hueco a hueco a partir de las dos primeras: dos símbolos iguales dan una bandera hacia la izquierda, una bandera hacia la izquierda no cambia nada, y dos distintos entre un cuadrado, un rombo y una bandera hacia la derecha dan el tercero. Se cumple en filas y columnas.</li>
+      <li>Todo lo demás es igual en todas las celdas.</li>
+    </ul>
+    <p class="caption">Nivel 4 en la app. El mismo ejemplo aparece en la app después de una respuesta incorrecta en esta regla. Reglas del ejemplo: Movimiento por una trayectoria, Combinación hueco a hueco.</p>
+  </section>
+
+  <section class="card prose">
+    <h2>Cómo reconocerla</h2>
+    <ol>
+      <li>Busca una fila completa en la que el mismo símbolo esté en el mismo hueco de las celdas uno y dos. El símbolo de ese hueco en la celda tres es el neutro.</li>
+      <li>Busca un hueco en el que el símbolo neutro esté en una de las celdas: el símbolo de la otra debe quedarse en la celda tres. Dos símbolos distintos dan el tercero.</li>
+      <li>Calcula la celda vacía hueco a hueco a partir de la última fila, y compruébala con la última columna. Las dos deben dar la misma celda.</li>
+    </ol>
+    <p class="caption">Más sobre el formato: <a href="/es/que-es-un-test-de-matrices.html">qué es un test de matrices</a> y <a href="/es/test-psicotecnico.html">cómo se usan los tests psicotécnicos en la selección de personal</a>.</p>
+  </section>
+
+  <nav class="pager" aria-label="Todas las reglas">
+    <a class="prev" href="/es/reglas/covariacion.html"><span>Regla anterior</span><strong>Covariación</strong></a>
+    <a class="all" href="/es/reglas/">Todas las reglas</a>
+    <a class="next" href="/es/reglas/paso-creciente.html"><span>Regla siguiente</span><strong>Paso creciente</strong></a>
+  </nav>
+  </div>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Practica de verdad.</h2>
+      <p>En la app los ejercicios se generan en el teléfono y la explicación aclara cada regla. Cinco ejercicios son gratis; el resto se desbloquea con una compra única.</p>
+      <a class="button light" href="https://apps.apple.com/es/app/id6814397251?pt=126693486&amp;ct=es-reglas-combinacion-hueco-a-&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Descargar en el App Store</a>
+      <p class="note">Requiere un iPhone con iOS 17 o posterior.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav>
+    <a href="/es/">Inicio</a>
+    <a href="/es/privacidad.html">Política de privacidad</a>
+    <a href="/es/soporte.html">Soporte</a>
+    <a href="https://matristest.se/regler/platsoperator.html" hreflang="sv">Svenska</a>
+    <a href="/rules/slot-by-slot-combination.html" hreflang="en">English</a>
+    <a href="/de/regeln/platzweise-verknuepfung.html" hreflang="de">Deutsch</a>
+    <a href="/no/regler/plass-for-plass.html" hreflang="nb">Norsk</a>
+    <a href="/da/regler/plads-for-plads.html" hreflang="da">Dansk</a>
+    <a href="/nl/regels/combinatie-per-plek.html" hreflang="nl">Nederlands</a>
+    <a href="/fr/regles/combinaison-par-emplacement.html" hreflang="fr">Français</a>
+    <a href="/fi/saannot/paikoittainen-yhdistely.html" hreflang="fi">Suomi</a>
+    <a href="/pl/reguly/laczenie-miejsce-po-miejscu.html" hreflang="pl">Polski</a>
+  </nav>
+</footer>
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>

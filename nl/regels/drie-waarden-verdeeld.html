@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drie waarden verdeeld: zo werkt de regel in een matrixtest</title>
+<meta name="description" content="Drie waarden verdeeld: drie waarden komen elk precies één keer voor in elke rij en elke kolom, zoals in een sudoku. Uitgewerkt voorbeeld met uitleg.">
+<link rel="canonical" href="https://matrixreasoning.app/nl/regels/drie-waarden-verdeeld.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/regler/fordelning-av-tre.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/three-values-distributed.html">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/verteilung-von-drei-werten.html">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/fordeling-av-tre.html">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/fordeling-af-tre.html">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/drie-waarden-verdeeld.html">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/trois-valeurs-reparties.html">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/tres-valores-repartidos.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/kolmen-arvon-jako.html">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/rozklad-trzech-wartosci.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/three-values-distributed.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Capaciteitentest Trainer">
+<meta property="og:locale" content="nl_NL">
+<meta property="og:title" content="Drie waarden verdeeld: zo werkt de regel in een matrixtest">
+<meta property="og:description" content="Drie waarden verdeeld: drie waarden komen elk precies één keer voor in elke rij en elke kolom, zoals in een sudoku. Uitgewerkt voorbeeld met uitleg.">
+<meta property="og:url" content="https://matrixreasoning.app/nl/regels/drie-waarden-verdeeld.html">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Hoofdmenu">
+  <a class="wordmark" href="/nl/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Capaciteitentest Trainer</span></a>
+  <div class="links"><a href="/nl/#try">Probeer een opgave</a><a href="/nl/regels/">De regels</a><a href="/nl/abstract-redeneren.html">Over matrixtests</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Taal"><span lang="nl">NL</span><a href="/rules/three-values-distributed.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/nl/app/id6814397251?pt=126693486&amp;ct=nl-regels-drie-waarden-verdeel&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Probeer gratis</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">Regeltype in matrixtests</p>
+    <h1>Drie waarden verdeeld</h1>
+  </header>
+
+  <div class="narrow">
+  <article class="card prose">
+    <h2>Zo werkt de regel</h2>
+    <p>Drie waarden, bijvoorbeeld drie vormen of drie vullingen, komen elk één keer voor in elke rij en één keer in elke kolom. De volgorde kan per rij verschillen. Het principe is hetzelfde als in een sudoku.</p>
+    <p>De regel lijkt toeval tot je gaat tellen. Wie een richting zoekt, iets dat groeit of draait, vindt er geen en gaat zonder regel naar de opties. Dan komen de fouten.</p>
+  </article>
+
+  <section class="card example" aria-labelledby="exempel">
+    <h2 id="exempel">Uitgewerkt voorbeeld</h2>
+    <p class="caption">Het vak rechtsonder is het antwoord, gemarkeerd. De uitleg onder de matrix is dezelfde tekst die de app geeft.</p>
+    <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;diamond&quot;,&quot;size&quot;:3}],&quot;revealed&quot;:8}' data-matrix-label="Uitgewerkte matrix van drie bij drie vakken"></div>
+    <h3>Regels in het voorbeeld</h3>
+    <ul>
+      <li>Elk van deze drie komt één keer voor in elke rij en elke kolom: ongevuld, gevuld en gestippeld.</li>
+      <li>Al het andere is in elk vak hetzelfde.</li>
+    </ul>
+    <p class="caption">Niveau 1 in de app. Hetzelfde voorbeeld verschijnt in de app na een fout antwoord op deze regel. Regels in het voorbeeld: Drie waarden verdeeld.</p>
+  </section>
+
+  <section class="card prose">
+    <h2>Zo herken je hem</h2>
+    <ol>
+      <li>Zijn er in de hele matrix precies drie verschillende waarden? Dan is het waarschijnlijk deze regel.</li>
+      <li>Controleer of elke rij alle drie heeft. Controleer daarna de kolommen.</li>
+      <li>Het lege vak krijgt de waarde die zowel in zijn rij als in zijn kolom ontbreekt.</li>
+    </ol>
+    <p class="caption">Meer over het formaat: <a href="/nl/abstract-redeneren.html">wat een matrixtest is</a> en <a href="/nl/capaciteitentest.html">hoe capaciteitentests bij sollicitaties worden gebruikt</a>.</p>
+  </section>
+
+  <nav class="pager" aria-label="Alle regels">
+    <a class="prev" href="/nl/regels/stapsgewijze-verandering.html"><span>Vorige regel</span><strong>Stapsgewijze verandering</strong></a>
+    <a class="all" href="/nl/regels/">Alle regels</a>
+    <a class="next" href="/nl/regels/gecombineerde-patronen.html"><span>Volgende regel</span><strong>Gecombineerde patronen</strong></a>
+  </nav>
+  </div>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Oefen het echt.</h2>
+      <p>In de app worden de opgaven op de telefoon gemaakt en legt het antwoord elke regel uit. Vijf opgaven zijn gratis; de rest ontgrendel je met een eenmalige aankoop.</p>
+      <a class="button light" href="https://apps.apple.com/nl/app/id6814397251?pt=126693486&amp;ct=nl-regels-drie-waarden-verdeel&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Download in de App Store</a>
+      <p class="note">Vereist een iPhone met iOS 17 of nieuwer.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav>
+    <a href="/nl/">Start</a>
+    <a href="/nl/privacybeleid.html">Privacybeleid</a>
+    <a href="/nl/support.html">Support</a>
+    <a href="https://matristest.se/regler/fordelning-av-tre.html" hreflang="sv">Svenska</a>
+    <a href="/rules/three-values-distributed.html" hreflang="en">English</a>
+    <a href="/de/regeln/verteilung-von-drei-werten.html" hreflang="de">Deutsch</a>
+    <a href="/no/regler/fordeling-av-tre.html" hreflang="nb">Norsk</a>
+    <a href="/da/regler/fordeling-af-tre.html" hreflang="da">Dansk</a>
+    <a href="/fr/regles/trois-valeurs-reparties.html" hreflang="fr">Français</a>
+    <a href="/es/reglas/tres-valores-repartidos.html" hreflang="es">Español</a>
+    <a href="/fi/saannot/kolmen-arvon-jako.html" hreflang="fi">Suomi</a>
+    <a href="/pl/reguly/rozklad-trzech-wartosci.html" hreflang="pl">Polski</a>
+  </nav>
+</footer>
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>

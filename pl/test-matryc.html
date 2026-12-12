@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test matryc: czym jest i jak rozwiązywać zadania z matrycami</title>
+<meta name="description" content="Test matryc pokazuje trzy na trzy figury, z których jednej brakuje. Jak działają reguły, jak podejść do zadania i ile ćwiczeń wymaga test logiczny.">
+<link rel="canonical" href="https://matrixreasoning.app/pl/test-matryc.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/vad-ar-ett-matristest.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/matrix-reasoning-test.html">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/matrizentest.html">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/hva-er-en-matrisetest.html">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/hvad-er-en-matrixtest.html">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/abstract-redeneren.html">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/test-de-matrices.html">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/que-es-un-test-de-matrices.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/mika-on-matriisitesti.html">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/test-matryc.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/matrix-reasoning-test.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Test matryc: trening logiki">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Test matryc: czym jest i jak rozwiązywać zadania z matrycami">
+<meta property="og:description" content="Trzy na trzy figury, jednej brakuje. Reguły, kolejność pracy i ile ćwiczeń potrzeba.">
+<meta property="og:url" content="https://matrixreasoning.app/pl/test-matryc.html">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Menu główne">
+  <a class="wordmark" href="/pl/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Test matryc: trening logiki</span></a>
+  <div class="links"><a href="/pl/#try">Wypróbuj zadanie</a><a href="/pl/reguly/">Reguły</a><a href="/pl/test-matryc.html">O teście matryc</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Język"><span lang="pl">PL</span><a href="/matrix-reasoning-test.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/pl/app/id6814397251?pt=126693486&amp;ct=pl-test-matryc&amp;mt=8&amp;l=pl"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Wypróbuj za darmo</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">O formacie</p>
+    <h1>Czym jest test matryc?</h1>
+    <p class="lead">Trzy na trzy figury, jednej komórki brakuje. Format łatwo opisać i można go wyćwiczyć. Tutaj zobaczysz, jak działają zadania i jak do nich podejść.</p>
+  </header>
+
+  <div class="narrow">
+  <div class="card prose">
+    <ul class="toc" aria-label="Spis treści">
+      <li><a href="#task">Jak wygląda zadanie</a></li>
+      <li><a href="#rules">Reguły</a></li>
+      <li><a href="#order">Kolejność pracy</a></li>
+      <li><a href="#mistakes">Typowe błędy</a></li>
+      <li><a href="#practice">Ile ćwiczeń</a></li>
+      <li><a href="#words">Matryce, logika, abstrakcja, test niewerbalny</a></li>
+    </ul>
+  </div>
+
+  <article class="card prose" id="task">
+    <h2>Jak wygląda zadanie</h2>
+    <p>Test matryc składa się z zadań, które pokazują siatkę trzy na trzy komórki. Osiem komórek zawiera figury; dziewiąta jest pusta. Pod siatką jest sześć odpowiedzi do wyboru, a zadanie polega na wybraniu tej, która pasuje do pustej komórki. Zawsze jest dokładnie jedna poprawna odpowiedź.</p>
+    <p>Figury w komórkach podlegają regułom, które obowiązują wzdłuż wierszy, wzdłuż kolumn albo w obu kierunkach. Reguły dotyczą różnych części figury: kształtu, liczby, rozmiaru, wypełnienia, kierunku, linii przy krawędzi, kropki, która się przesuwa. W najłatwiejszych zadaniach obowiązuje jedna reguła. W najtrudniejszych trzy lub cztery naraz, a odpowiedzi różnią się jednym szczegółem.</p>
+    <p>Zadania są na czas i stają się coraz trudniejsze. Test nie mierzy wiedzy; mierzy zdolność dostrzeżenia wzoru i wyciągnięcia z niego wniosku, bez słów i bez liczb. Dlatego format nazywa się też rozumowaniem niewerbalnym albo abstrakcyjnym.</p>
+    <p>Jeśli wolisz zobaczyć zadanie, niż o nim czytać: <a href="/pl/#try">pięć zadań można rozwiązać na stronie głównej</a>, z odpowiedziami.</p>
+  </article>
+
+  <article class="card prose" id="rules">
+    <h2>Reguły stojące za każdym zadaniem</h2>
+    <p>Format można wyćwiczyć dlatego, że reguł jest niewiele. Liczymy osiemnaście typów reguł, a każde zadanie jest zbudowane z jednej lub kilku z nich. Kto widział wszystkie osiemnaście, nie musi w trakcie testu odkrywać niczego nowego, tylko rozpoznawać.</p>
+    <p>Reguły można pogrupować według tego, co robią:</p>
+    <ul>
+      <li><strong>Serie.</strong> Coś zmienia się o tyle samo w każdej komórce: <a href="/pl/reguly/zmiana-krok-po-kroku.html">zmiana krok po kroku</a>, <a href="/pl/reguly/liczba-bokow.html">liczba boków</a>, <a href="/pl/reguly/stopien-wypelnienia.html">stopień wypełnienia</a> i <a href="/pl/reguly/ruch-po-sciezce.html">ruch po ścieżce</a>.</li>
+      <li><strong>Rozkład.</strong> Trzy wartości występują raz w każdym wierszu i każdej kolumnie: <a href="/pl/reguly/rozklad-trzech-wartosci.html">rozkład trzech wartości</a> i <a href="/pl/reguly/figury-zagniezdzone.html">figury zagnieżdżone</a>.</li>
+      <li><strong>Łączenie.</strong> Trzecia komórka powstaje z dwóch pierwszych: <a href="/pl/reguly/nalozenie-wzorow.html">nałożenie wzorów</a>, <a href="/pl/reguly/wzory-ktore-sie-znosza.html">wzory, które się znoszą</a> i <a href="/pl/reguly/dzialania-na-liczbie.html">działania na liczbie</a>.</li>
+      <li><strong>Przekształcenie.</strong> Komórka zostaje odbita albo obrócona: <a href="/pl/reguly/odbicie-lustrzane.html">odbicie lustrzane</a> i <a href="/pl/reguly/obrot-calej-komorki.html">obrót całej komórki</a>.</li>
+      <li><strong>Powiązanie.</strong> Jedna cecha wyznacza drugą: <a href="/pl/reguly/regula-warunkowa.html">reguła warunkowa</a> i <a href="/pl/reguly/wspolzmiennosc.html">współzmienność</a>.</li>
+      <li><strong>Stała wartość.</strong> Jakaś cecha jest taka sama we wszystkich komórkach. Ta reguła występuje prawie w każdym zadaniu i rzadko sprawia kłopot.</li>
+    </ul>
+    <p>Każda reguła ma własną stronę z rozwiązanym przykładem i odpowiedzią. <a href="/pl/reguly/">Wszystkie reguły są zebrane tutaj.</a></p>
+  </article>
+
+  <article class="card prose" id="order">
+    <h2>Kolejność pracy, która pomaga</h2>
+    <p>Najczęstszy błąd to patrzenie najpierw na odpowiedzi do wyboru. Wtedy szukasz tego, co wygląda na poprawne, zamiast tego, co jest poprawne, a błędne odpowiedzi są zbudowane tak, żeby wyglądały na poprawne. Kolejność poniżej pozwala tego uniknąć.</p>
+    <ol>
+      <li><strong>Rozłóż komórkę na części.</strong> Kształt, liczba, rozmiar, wypełnienie, kierunek, linie, kropka. Każdą częścią rządzi jej własna reguła.</li>
+      <li><strong>Znajdź regułę dla każdej części w wierszu pierwszym i drugim.</strong> Potem sprawdź, czy działa też w kolumnach.</li>
+      <li><strong>Zbuduj odpowiedź w głowie</strong>, zanim spojrzysz na odpowiedzi do wyboru. Jaki kształt, ile, jak duże, jakie wypełnienie.</li>
+      <li><strong>Odrzuć odpowiedzi, które łamią regułę.</strong> Kilka różni się tylko jednym szczegółem, więc sprawdzaj jedną część naraz.</li>
+      <li><strong>Wykorzystaj czas.</strong> Pośpieszny błąd kosztuje więcej niż kilka dodatkowych sekund, zwłaszcza w teście adaptacyjnym, w którym błąd obniża poziom następnego zadania.</li>
+    </ol>
+  </article>
+
+  <article class="card prose" id="mistakes">
+    <h2>Typowe błędy</h2>
+    <ul>
+      <li><strong>Widzenie obrotu tam, gdzie jest odbicie lustrzane.</strong> Obrócone L i odbite L wyglądają inaczej, a odpowiedzi często różnią się właśnie tym. Patrz na coś, co łamie symetrię.</li>
+      <li><strong>Szukanie kierunku, gdy reguła to rozkład.</strong> Trzy wartości, z których każda występuje raz w wierszu, wyglądają na przypadek, dopóki ich nie policzysz.</li>
+      <li><strong>Czytanie dwóch warstw jako jednej.</strong> Figura wewnątrz innej podlega własnej regule. Najpierw odczytaj zewnętrzną, potem wewnętrzną.</li>
+      <li><strong>Poprzestanie na wierszu.</strong> Wiele reguł działa też w kolumnach, a pusta komórka musi pasować w obu kierunkach.</li>
+      <li><strong>Ocenianie na oko przy małych różnicach.</strong> Sześć czy siedem kątów, jeden stopień rozmiaru, ćwierć wypełnienia. Licz, zamiast szacować.</li>
+    </ul>
+  </article>
+
+  <article class="card prose" id="practice">
+    <h2>Ile ćwiczeń potrzeba</h2>
+    <p>Format opanujesz w kilka dni. Najważniejsze jest to, żeby zobaczyć każdy typ reguły przynajmniej raz, rozwiązać kilka zadań na czas i zrozumieć każdy błąd, zamiast po prostu iść dalej. Kilka skupionych sesji daje więcej niż tygodnie rozproszonych ćwiczeń.</p>
+    <p>Ćwiczenia robią różnicę w tego typu zadaniach: kto zna format, nie musi go poznawać w trakcie testu, popełnia mniej błędów z nieuwagi i lepiej wykorzystuje czas. Nikt nie może obiecać wyniku, a poziom w naszej aplikacji to własna skala aplikacji, a nie przewidywanie wyniku w jakimkolwiek innym teście.</p>
+    <p>Dobre ćwiczenia od złych odróżnia odpowiedź. Odpowiedź, która mówi tylko, która opcja była poprawna, niczego nie uczy. Odpowiedź, która mówi, jaka reguła obowiązywała i co dokładnie przeoczyłeś, sprawia, że następne zadanie z tą samą regułą pójdzie dobrze.</p>
+  </article>
+
+  <article class="card prose" id="words">
+    <h2>Matryce, logika, abstrakcja, test niewerbalny</h2>
+    <p>Tych słów używa się zamiennie i wszystkie mogą oznaczać to samo zadanie. Test psychologiczny, test zdolności poznawczych albo test psychometryczny to szerokie określenie testów, które mierzą myślenie, a taki test może mieć kilka części. Rozumowanie logiczne to część dotycząca wzorów i wnioskowania. Rozumowanie abstrakcyjne i niewerbalne mówi to samo z innej strony: bez słów, bez liczb. Test matryc to format: siatka trzy na trzy figury, w której brakuje jednej komórki.</p>
+    <p>W rekrutacji test logiczny to zwykle test matryc i to właśnie możesz tutaj ćwiczyć. Jak cały test psychologiczny jest używany w selekcji i jak przygotować się w kilka dni, opisuje strona o <a href="/pl/test-logiczny.html">testach logicznych w rekrutacji</a>.</p>
+  </article>
+  </div>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Ćwicz z odpowiedziami, które wyjaśniają.</h2>
+      <p>Test matryc: trening logiki tworzy zadania na telefonie i po każdej odpowiedzi mówi ci, które reguły obowiązywały. Pięć zadań jest darmowych; resztę odblokowuje jednorazowy zakup.</p>
+      <a class="button light" href="https://apps.apple.com/pl/app/id6814397251?pt=126693486&amp;ct=pl-test-matryc&amp;mt=8&amp;l=pl"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Pobierz w App Store</a>
+      <p class="note">Wymaga iPhone’a z iOS 17 lub nowszym.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav>
+    <a href="/pl/">Strona główna</a>
+    <a href="/pl/polityka-prywatnosci.html">Polityka prywatności</a>
+    <a href="/pl/pomoc.html">Pomoc</a>
+    <a href="https://matristest.se/vad-ar-ett-matristest.html" hreflang="sv">Svenska</a>
+    <a href="/matrix-reasoning-test.html" hreflang="en">English</a>
+    <a href="/de/matrizentest.html" hreflang="de">Deutsch</a>
+    <a href="/no/hva-er-en-matrisetest.html" hreflang="nb">Norsk</a>
+    <a href="/da/hvad-er-en-matrixtest.html" hreflang="da">Dansk</a>
+    <a href="/nl/abstract-redeneren.html" hreflang="nl">Nederlands</a>
+    <a href="/fr/test-de-matrices.html" hreflang="fr">Français</a>
+    <a href="/es/que-es-un-test-de-matrices.html" hreflang="es">Español</a>
+    <a href="/fi/mika-on-matriisitesti.html" hreflang="fi">Suomi</a>
+  </nav>
+</footer>
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>

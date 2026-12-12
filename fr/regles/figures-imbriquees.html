@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Figures imbriquées: comment fonctionne la règle dans un test de matrices</title>
+<meta name="description" content="Figures imbriquées : une figure dans une autre, et la figure intérieure suit sa propre règle. Exemple corrigé avec explication.">
+<link rel="canonical" href="https://matrixreasoning.app/fr/regles/figures-imbriquees.html">
+<link rel="alternate" hreflang="sv" href="https://matristest.se/regler/nastlade-figurer.html">
+<link rel="alternate" hreflang="en" href="https://matrixreasoning.app/rules/nested-figures.html">
+<link rel="alternate" hreflang="de" href="https://matrixreasoning.app/de/regeln/verschachtelte-figuren.html">
+<link rel="alternate" hreflang="nb" href="https://matrixreasoning.app/no/regler/figurer-inni-hverandre.html">
+<link rel="alternate" hreflang="da" href="https://matrixreasoning.app/da/regler/figurer-i-figurer.html">
+<link rel="alternate" hreflang="nl" href="https://matrixreasoning.app/nl/regels/figuren-in-elkaar.html">
+<link rel="alternate" hreflang="fr" href="https://matrixreasoning.app/fr/regles/figures-imbriquees.html">
+<link rel="alternate" hreflang="es" href="https://matrixreasoning.app/es/reglas/figuras-anidadas.html">
+<link rel="alternate" hreflang="fi" href="https://matrixreasoning.app/fi/saannot/sisakkaiset-kuviot.html">
+<link rel="alternate" hreflang="pl" href="https://matrixreasoning.app/pl/reguly/figury-zagniezdzone.html">
+<link rel="alternate" hreflang="x-default" href="https://matrixreasoning.app/rules/nested-figures.html">
+<meta name="theme-color" content="#F1F3F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0D12" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Test psychotechnique: matrices">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Figures imbriquées: comment fonctionne la règle dans un test de matrices">
+<meta property="og:description" content="Figures imbriquées : une figure dans une autre, et la figure intérieure suit sa propre règle. Exemple corrigé avec explication.">
+<meta property="og:url" content="https://matrixreasoning.app/fr/regles/figures-imbriquees.html">
+<meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6814397251">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css?v=18">
+<script src="/assets/lang.js?v=1" defer></script>
+</head>
+<body>
+<div class="page">
+
+<nav class="nav" aria-label="Menu principal">
+  <a class="wordmark" href="/fr/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Test psychotechnique: matrices</span></a>
+  <div class="links"><a href="/fr/#try">Essayer un exercice</a><a href="/fr/regles/">Les règles</a><a href="/fr/test-de-matrices.html">Le test de matrices</a></div>
+  <div class="spacer"></div>
+  <div class="lang" aria-label="Langue"><span lang="fr">FR</span><a href="/rules/nested-figures.html" lang="en" hreflang="en">EN</a></div>
+  <span class="rating"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5l2.94 5.96 6.56.95-4.75 4.63 1.12 6.54L12 17.5l-5.87 3.08 1.12-6.54L2.5 9.41l6.56-.95z"/></svg></span><span class="rating-text">App Store</span></span>
+  <a class="cta" href="https://apps.apple.com/fr/app/id6814397251?pt=126693486&amp;ct=fr-regles-figures-imbriquees&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Essayer gratuitement</a>
+</nav>
+
+<main>
+  <header class="page-header">
+    <p class="meta">Type de règle des tests de matrices</p>
+    <h1>Figures imbriquées</h1>
+  </header>
+
+  <div class="narrow">
+  <article class="card prose">
+    <h2>Comment fonctionne la règle</h2>
+    <p>Une figure se trouve à l&#x27;intérieur d&#x27;une autre, et la figure intérieure suit sa propre règle : elle change de forme ligne par ligne, ou se répartit en trois valeurs sur les lignes et les colonnes. La figure extérieure peut suivre une autre règle en même temps, ou rester la même.</p>
+    <p>L&#x27;exercice a donc deux niveaux, qu&#x27;il faut lire séparément. Qui voit la case comme une seule figure ne trouve aucune règle. Commencez par la figure extérieure, passez à l&#x27;intérieure, et vérifiez les options pour les deux.</p>
+  </article>
+
+  <section class="card example" aria-labelledby="exempel">
+    <h2 id="exempel">Exemple corrigé</h2>
+    <p class="caption">La case en bas à droite est la réponse, mise en évidence. La correction sous la matrice est le même texte que celui de l'app.</p>
+    <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;circle&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;diamond&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;heptagon&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;triangle&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;pentagon&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;diamond&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;heptagon&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;triangle&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;pentagon&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;circle&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;triangle&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;pentagon&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;circle&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;triangle&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;empty&quot;,&quot;innerFill&quot;:&quot;solid&quot;,&quot;innerShape&quot;:&quot;diamond&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;heptagon&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="Matrice corrigée de trois cases sur trois"></div>
+    <h3>Règles de l'exemple</h3>
+    <ul>
+      <li>La figure intérieure est tour à tour un cercle, un triangle et un losange, une fois dans chaque ligne et chaque colonne.</li>
+      <li>Un triangle, un pentagone et un heptagone apparaissent chacun une fois dans chaque ligne et chaque colonne.</li>
+      <li>Tout le reste est identique dans toutes les cases.</li>
+    </ul>
+    <p class="caption">Niveau 4 dans l&#x27;app. Le même exemple s&#x27;affiche dans l&#x27;app après une mauvaise réponse sur cette règle. Règles de l'exemple: Figures imbriquées, Trois valeurs réparties.</p>
+  </section>
+
+  <section class="card prose">
+    <h2>Comment la reconnaître</h2>
+    <ol>
+      <li>Y a-t-il une figure à l&#x27;intérieur d&#x27;une autre ? Lisez d&#x27;abord la forme extérieure seule.</li>
+      <li>Lisez ensuite l&#x27;intérieure : change-t-elle de forme le long de la ligne, ou trois formes sont-elles réparties sur la matrice ?</li>
+      <li>La réponse doit convenir aux deux niveaux. Les options ne diffèrent souvent que par la figure intérieure.</li>
+    </ol>
+    <p class="caption">En savoir plus sur le format : <a href="/fr/test-de-matrices.html">ce qu'est un test de matrices</a> et <a href="/fr/test-psychotechnique.html">comment les tests psychotechniques sont utilisés dans le recrutement</a>.</p>
+  </section>
+
+  <nav class="pager" aria-label="Toutes les règles">
+    <a class="prev" href="/fr/regles/rotation-de-toute-la-case.html"><span>Règle précédente</span><strong>Rotation de toute la case</strong></a>
+    <a class="all" href="/fr/regles/">Toutes les règles</a>
+    <a class="next" href="/fr/regles/nombre-de-cotes.html"><span>Règle suivante</span><strong>Nombre de côtés</strong></a>
+  </nav>
+  </div>
+
+  <section class="block" id="get">
+    <div class="cta-panel">
+      <h2>Entraînez-vous pour de bon.</h2>
+      <p>Dans l'app, les exercices sont générés sur le téléphone et la correction explique chaque règle. Cinq exercices sont gratuits ; le reste se débloque avec un achat unique.</p>
+      <a class="button light" href="https://apps.apple.com/fr/app/id6814397251?pt=126693486&amp;ct=fr-regles-figures-imbriquees&amp;mt=8"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>Télécharger dans l'App Store</a>
+      <p class="note">Nécessite un iPhone sous iOS 17 ou version ultérieure.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav>
+    <a href="/fr/">Accueil</a>
+    <a href="/fr/politique-de-confidentialite.html">Politique de confidentialité</a>
+    <a href="/fr/support.html">Assistance</a>
+    <a href="https://matristest.se/regler/nastlade-figurer.html" hreflang="sv">Svenska</a>
+    <a href="/rules/nested-figures.html" hreflang="en">English</a>
+    <a href="/de/regeln/verschachtelte-figuren.html" hreflang="de">Deutsch</a>
+    <a href="/no/regler/figurer-inni-hverandre.html" hreflang="nb">Norsk</a>
+    <a href="/da/regler/figurer-i-figurer.html" hreflang="da">Dansk</a>
+    <a href="/nl/regels/figuren-in-elkaar.html" hreflang="nl">Nederlands</a>
+    <a href="/es/reglas/figuras-anidadas.html" hreflang="es">Español</a>
+    <a href="/fi/saannot/sisakkaiset-kuviot.html" hreflang="fi">Suomi</a>
+    <a href="/pl/reguly/figury-zagniezdzone.html" hreflang="pl">Polski</a>
+  </nav>
+</footer>
+</div>
+<script src="/assets/matrix.js?v=18" defer></script>
+</body>
+</html>
