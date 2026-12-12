@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Practise for the Alva Labs logic test | Matrix Reasoning Trainer</title>
+<title>Alva Labs logic test: free practice with solved tasks | Matrix Reasoning Trainer</title>
 <meta name="description" content="The Alva Labs logic test is 20 matrix tasks with two minutes each, and you get one attempt. Practise the format beforehand with Matrix Reasoning Trainer. Five tasks free.">
 <link rel="canonical" href="https://matrixreasoning.app/alva-labs-logic-test.html">
 <link rel="alternate" hreflang="sv" href="https://matristest.se/alva-labs-logiktest.html">
@@ -17,7 +17,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matrix Reasoning Trainer">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="Practise for the Alva Labs logic test | Matrix Reasoning Trainer">
+<meta property="og:title" content="Alva Labs logic test: free practice with solved tasks | Matrix Reasoning Trainer">
 <meta property="og:description" content="The Alva Labs logic test is 20 matrix tasks with two minutes each, and you get one attempt. Practise the format beforehand with Matrix Reasoning Trainer. Five tasks free.">
 <meta property="og:url" content="https://matrixreasoning.app/alva-labs-logic-test.html">
 <meta property="og:image" content="https://matrixreasoning.app/assets/img/og.jpg">
@@ -77,6 +77,15 @@
   ]
 }
 </script>
+<style>
+.worked .solved { margin: var(--space-snug) auto; max-width: 360px; }
+.worked .choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: var(--space-snug) auto 0; padding: 0; list-style: none; max-width: 360px; }
+.worked .choices li { margin: 0; text-align: center; font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.worked .choices .glyph { aspect-ratio: 1; padding: 6px; border: 1.5px solid var(--hairline); border-radius: 12px; background: var(--card); margin-bottom: 4px; color: var(--ink); }
+.worked .choices .glyph svg { color: var(--ink); opacity: 1; }
+.worked details { margin-top: var(--space-snug); }
+.worked .answer { font-weight: 600; }
+</style>
 <script src="/assets/lang.js?v=1" defer></script>
 </head>
 <body>
@@ -195,6 +204,40 @@
         <li>Score on a 10-point scale, right after the test.</li>
       </ul>
       <p class="caption">According to the <a href="https://help.alvalabs.io/en/articles/3135413-how-does-alva-s-logic-test-work" rel="nofollow">Alva Labs help centre</a>, read 5 November 2026. Matrix Reasoning Trainer is independent and has no connection to Alva Labs. The level in the app is the app's own scale, not a prediction of the result on any other test.</p>
+    </article>
+  </section>
+
+  <section class="block narrow worked" id="example">
+    <article class="card prose">
+      <h2>How to solve a task.</h2>
+      <p>An example in the same format as the test: eight cells, one empty, six options. Try it yourself before you open the solution.</p>
+      <ol>
+        <li>Read the top row from left to right. What changes, and how?</li>
+        <li>Look at one property at a time: shape, number, fill, direction. Often two things change at once, each by its own rule.</li>
+        <li>Check against the columns. A rule that fits the rows but not the columns is the wrong rule.</li>
+        <li>Decide what belongs in the empty cell before you look at the options. Then pick the only one that fits every rule.</li>
+      </ol>
+      <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},null],&quot;revealed&quot;:-1}' data-matrix-label="Matrix of three by three cells with the bottom right cell empty"></div>
+      <ol class="choices" aria-label="Six options, A to F">
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>A</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroS&quot;,&quot;size&quot;:3}'></div>B</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1}'></div>C</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}'></div>D</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:2,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;tetroT&quot;,&quot;size&quot;:5}'></div>E</li>
+        <li><div class="glyph" data-cell-json='{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3}'></div>F</li>
+      </ol>
+      <details>
+        <summary>Show the solution</summary>
+        <p class="answer">The answer is D.</p>
+        <ul>
+          <li>The size does not change to the right and increases by 1 step downwards.</li>
+          <li>Filled, striped and dotted each appear once in every row and every column.</li>
+          <li>Everything else is the same in every cell.</li>
+        </ul>
+        <div class="solved" data-matrix-json='{&quot;cells&quot;:[{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:1},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:3},{&quot;count&quot;:1,&quot;fill&quot;:&quot;striped&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;dotted&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5},{&quot;count&quot;:1,&quot;fill&quot;:&quot;solid&quot;,&quot;lines&quot;:0,&quot;shape&quot;:&quot;trapezoid&quot;,&quot;size&quot;:5}],&quot;revealed&quot;:8}' data-matrix-label="The same matrix with the answer in place"></div>
+        <p class="caption">Level 3 of 10 in the app. Rules: Step by step change, Three values distributed.</p>
+      </details>
+      <p><a href="/alva-labs-logic-test-examples.html">More solved tasks, from easy to hard</a></p>
     </article>
   </section>
 
