@@ -33,7 +33,7 @@
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="image" href="/assets/img/fi_puzzle.webp" fetchpriority="high">
-<link rel="stylesheet" href="/assets/site.css?v=42">
+<link rel="stylesheet" href="/assets/site.css?v=43">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -163,20 +163,26 @@
   </section>
 
   <section class="block" id="app">
-    <!-- enheter: bilderna görs av build/enheter.py -->
+    <!-- tva-satt: Petters önskemål 2026-12-25, i stället för skärmarna -->
     <div class="block-head">
-      <h2>Tämän saat.</h2>
-      <p>Harjoittele tietokoneella, iPadilla tai puhelimella, myös iPhone Duolla. Samat tehtävät ja samat selitykset, missä ikinä harjoittelet.</p>
+      <h2>Kaksi tapaa harjoitella.</h2>
+      <p>Samat tehtävät ja samat ratkaisut. Valitse sopivin tai molemmat: tili ja ostos kulkevat mukana.</p>
     </div>
-    <figure class="devices" role="img" aria-label="Harjoittelu tietokoneella, iPadilla, iPhonella ja iPhone Duolla">
-      <div class="dev dev-desktop"><div class="browser"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.matristest.se</span></div><img src="/assets/img/enheter/en-desktop.webp" width="1600" height="1000" alt="" loading="lazy" decoding="async"></div></div>
-      <div class="dev dev-ipad"><div class="bezel"><img src="/assets/img/enheter/fi-ipad.webp" width="900" height="1201" alt="" loading="lazy" decoding="async"></div></div>
-      <div class="dev dev-duo"><div class="bezel"><img src="/assets/img/enheter/fi-duo.webp" width="760" height="1081" alt="" loading="lazy" decoding="async"></div></div>
-      <div class="dev dev-phone"><div class="bezel"><img src="/assets/img/fi_puzzle.webp" width="600" height="1304" alt="" loading="lazy" decoding="async"></div></div>
-    </figure>
-    <ul class="device-names" aria-hidden="true"><li>Tietokone</li><li>iPad</li><li>iPhone</li><li>iPhone Duo</li></ul>
-    <p class="devices-account"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Yksi tili antaa pääsyn kaikkiin.</span></p>
-    <!-- /enheter -->
+    <div class="value two-ways">
+      <article class="card">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3>Verkossa</h3>
+        <p>Aloita suoraan selaimessa. Luo tili sähköpostillasi, kun viisi ilmaista tehtävää on tehty.</p>
+        <div class="two-ways-actions"><a class="button primary" href="https://app.matristest.se/?lang=fi">Harjoittele nyt</a></div>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
+        <h3>Sovelluksessa</h3>
+        <p>Harjoittele bussissa ilman verkkoa. Ostitko verkossa? Yhdistä sovellus tiliisi koodilla.</p>
+        <div class="two-ways-actions"><a class="button secondary" href="https://apps.apple.com/fi/app/id6814397251?pt=126693486&amp;ct=fi-start&amp;mt=8&amp;l=fi"><svg class="apple" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>App Store</a></div>
+      </article>
+    </div>
+    <!-- /tva-satt -->
   </section>
 
   <section class="block" id="logiktest">
