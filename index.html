@@ -35,7 +35,7 @@
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="image" href="/assets/img/en_puzzle.webp" fetchpriority="high">
-<link rel="stylesheet" href="/assets/site.css?v=38">
+<link rel="stylesheet" href="/assets/site.css?v=40">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -66,10 +66,10 @@
   ]
 }
 </script>
-<script src="/assets/lang.js?v=8" defer></script>
+<script src="/assets/lang.js?v=10" defer></script>
 </head>
 <body>
-<div class="page">
+<div class="page has-phone">
 
 <nav class="nav" aria-label="Main menu">
   <a class="wordmark" href="/"><img src="/icon-192.png" width="28" height="28" alt=""><span>Matrix Reasoning</span></a>
@@ -87,6 +87,12 @@
       <a class="button light" href="https://app.matristest.se/?lang=en">Train now</a>
       <div class="more-actions"><a class="button ghost" href="/android/"><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.3.3-.5.8-.5 1.4v16c0 .6.2 1.1.5 1.4l.1.1 9-9v-.2l-9-9-.1.1zm12.1 12.1-3-3v-.2l3-3 .1.1 3.6 2c1 .6 1 1.5 0 2.1l-3.6 2-.1.1zm-.1.1L13.1 12 4.2 20.9c.3.4.9.4 1.5.1l10.5-6.2zm0-5.6L5.7 3c-.6-.4-1.2-.3-1.5.1L13.1 12l3.1-2.8z"/></svg>Become an Android tester</a></div>
     </div>
+    <!-- telefon -->
+    <p class="phone-hint" aria-hidden="true"><span>Try the app on the right</span><svg class="phone-hint-arrow" viewBox="0 0 90 56" aria-hidden="true"><path d="M4 40 C 14 30, 26 21, 41 18.5 S 66 19, 80 27.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M68.5 18.5 C 72 21.5, 76.5 25, 81 27.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M81 27.8 C 76.5 29.5, 72 32, 68.8 35.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></p>
+    <div class="iphone-slot"><div class="iphone" id="try" data-phone="/assets/phone/en.json" data-phone-app="https://apps.apple.com/app/id6814397251?pt=126693486&amp;ct=en-start-phone&amp;mt=8">
+      <div class="iphone-device"><div class="iphone-screen"><picture><source srcset="/assets/img/en_puzzle_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/en_puzzle.webp" width="600" height="1304" alt="" fetchpriority="high"></picture></div></div>
+    </div></div>
+    <!-- /telefon -->
   </header>
 
   <section class="block" id="level">
@@ -159,33 +165,20 @@
   </section>
 
   <section class="block" id="app">
+    <!-- enheter: bilderna görs av build/enheter.py -->
     <div class="block-head">
-      <h2>What the app looks like.</h2>
-      <p>Calm, almost monochrome. The task is the only thing that takes attention.</p>
+      <h2>What you get.</h2>
+      <p>Train on your computer, iPad or phone, including iPhone Duo. The same puzzles and the same explanations wherever you train.</p>
     </div>
-    <!-- telefon -->
-    <div class="iphone-slot"><div class="iphone" id="try" data-phone="/assets/phone/en.json" data-phone-app="https://apps.apple.com/app/id6814397251?pt=126693486&amp;ct=en-start-phone&amp;mt=8">
-      <div class="iphone-device"><div class="iphone-screen"><picture><source srcset="/assets/img/en_puzzle_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/en_puzzle.webp" width="600" height="1304" alt="" fetchpriority="high"></picture></div></div>
-    </div></div>
-    <!-- /telefon -->
-    <div class="shots">
-      <figure>
-        <div class="phone"><picture><source srcset="/assets/img/en_puzzle_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/en_puzzle.webp" width="600" height="1304" alt="The task screen: a matrix of three by three figures, one cell missing, six options below." loading="lazy"></picture></div>
-        <figcaption><strong>Find the rule.</strong>Choose the figure that fits.</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><picture><source srcset="/assets/img/en_answer_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/en_answer.webp" width="600" height="1304" alt="The answer after a wrong choice: the correct option marked and every rule explained in text." loading="lazy"></picture></div>
-        <figcaption><strong>Answers right away.</strong>Every rule explained.</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><picture><source srcset="/assets/img/en_example_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/en_example.webp" width="600" height="1304" alt="A solved example of the rule three values distributed." loading="lazy"></picture></div>
-        <figcaption><strong>An example per rule.</strong>See the one you missed.</figcaption>
-      </figure>
-      <figure>
-        <div class="phone"><picture><source srcset="/assets/img/en_stats_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/en_stats.webp" width="600" height="1304" alt="The statistics screen: the level over time and the share of mistakes per rule type." loading="lazy"></picture></div>
-        <figcaption><strong>Follow your level.</strong>See what to practise.</figcaption>
-      </figure>
-    </div>
+    <figure class="devices" role="img" aria-label="Matrix Reasoning on a computer, iPad, iPhone and iPhone Duo">
+      <div class="dev dev-desktop"><div class="browser"><div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.matristest.se</span></div><picture><source srcset="/assets/img/enheter/en-desktop-dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/enheter/en-desktop.webp" width="1600" height="1000" alt="" loading="lazy" decoding="async"></picture></div></div>
+      <div class="dev dev-ipad"><div class="bezel"><img src="/assets/img/enheter/en-ipad.webp" width="900" height="1201" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="dev dev-duo"><div class="bezel"><img src="/assets/img/enheter/en-duo.webp" width="760" height="1081" alt="" loading="lazy" decoding="async"></div></div>
+      <div class="dev dev-phone"><div class="bezel"><picture><source srcset="/assets/img/en_puzzle_dark.webp" media="(prefers-color-scheme: dark)"><img src="/assets/img/en_puzzle.webp" width="600" height="1304" alt="" loading="lazy" decoding="async"></picture></div></div>
+    </figure>
+    <ul class="device-names" aria-hidden="true"><li>Computer</li><li>iPad</li><li>iPhone</li><li>iPhone Duo</li></ul>
+    <p class="devices-account"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>One account gives you access to all of them.</span></p>
+    <!-- /enheter -->
   </section>
 
   <section class="block" id="alva-labs">
@@ -337,7 +330,7 @@
     </div>
   </section>
 </main>
-
+<!-- hylla --><aside class="dock"></aside><!-- /hylla -->
 
 <footer class="footer">
   <nav class="footer-links" aria-label="Before the test">
